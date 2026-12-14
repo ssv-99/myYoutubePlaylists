@@ -1,6 +1,34 @@
 # Learning Resources
 
-### 1. Brain Gym: 04 Puzzle 04 #systemdesign
+### 1. The 'All From 9, Last From 10' Subtraction HACK
+- **URL**: [https://www.youtube.com/watch?v=MbgzOzTdzOA](https://www.youtube.com/watch?v=MbgzOzTdzOA)
+- **Channel**: Smartish TV
+- **Duration**: 1:19
+- **Views**: 6,716
+- **Likes**: 320
+- **Comments**: 16
+- **Thumbnail**: [View Image](https://i.ytimg.com/vi/MbgzOzTdzOA/maxresdefault.jpg)
+- **Description**:
+  Subtract from 100, 1000 or 10,000 without borrowing. Take every digit from 9, and the last digit from 10.
+  
+  In this video: 100 − 37, 1000 − 473, 1000 − 286 and the boss level 10,000 − 3,782.
+  
+  How it works (1000 − 473):
+  1. All from 9: 9 − 4 = 5, 9 − 7 = 2
+  2. Last from 10: 10 − 3 = 7
+  3. Answer: 527
+  
+  Why it works: 999 minus anything never needs borrowing (999 − 473 = 526), then add the 1 back: 527.
+  One catch: if the number you subtract ends in 0, drop the zero first and put it back after (1000 − 470 → 100 − 47 = 53 → 530).
+  
+  Now your turn: what's 1000 − 658? Answer in the comments.
+  
+  Follow SmartishTV for quick math and science that actually sticks.
+  Narration voice: ElevenLabs
+  
+  #smartishtv #math  #mentalmath  #mathtricks  #subtraction  #shorts
+
+### 2. Brain Gym: 04 Puzzle 04 #systemdesign
 - **URL**: [https://www.youtube.com/watch?v=qqGgfd_3UGw](https://www.youtube.com/watch?v=qqGgfd_3UGw)
 - **Channel**: DevMonk | System Design & AI
 - **Duration**: 2:27
@@ -34,7 +62,7 @@
   .
   Sound effects: Mixkit (free license)
 
-### 2. Why your cold emails aren't paying off | Best of Luck
+### 3. Why your cold emails aren't paying off | Best of Luck
 - **URL**: [https://www.youtube.com/watch?v=l7-eiKWhRHo](https://www.youtube.com/watch?v=l7-eiKWhRHo)
 - **Channel**: Vox
 - **Duration**: 43:28
@@ -75,7 +103,7 @@
   
   Produced by: Megan Cunnane, Wendy Mullin, Devan Joseph, Garrett Williams, Coby Weiss
 
-### 3. Chrome DevTools - Crash Course
+### 4. Chrome DevTools - Crash Course
 - **URL**: [https://www.youtube.com/watch?v=gTVpBbFWry8](https://www.youtube.com/watch?v=gTVpBbFWry8)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 1:14:51
@@ -112,7 +140,7 @@
   
   ❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp
 
-### 4. Claude Now Watermarks Its Text. How Do You Even Do That?
+### 5. Claude Now Watermarks Its Text. How Do You Even Do That?
 - **URL**: [https://www.youtube.com/watch?v=3FhxdhVMJoU](https://www.youtube.com/watch?v=3FhxdhVMJoU)
 - **Channel**: Squintist
 - **Duration**: 15:00
@@ -174,7 +202,7 @@
   12:53 What a watermark can actually answer
   13:25 How this channel gets made
 
-### 5. Did Google just kickstart the intelligence explosion?
+### 6. Did Google just kickstart the intelligence explosion?
 - **URL**: [https://www.youtube.com/watch?v=LoLYw--s-5w](https://www.youtube.com/watch?v=LoLYw--s-5w)
 - **Channel**: Fireship
 - **Duration**: 4:58
@@ -194,7 +222,7 @@
   🗞️ Newsletter: https://bytes.dev
   🧠 Courses: https://fireship.dev
 
-### 6. Apple Preview is kinda insane.
+### 7. Apple Preview is kinda insane.
 - **URL**: [https://www.youtube.com/watch?v=FMiTNASBHiE](https://www.youtube.com/watch?v=FMiTNASBHiE)
 - **Channel**: MacVince
 - **Duration**: 7:54
@@ -248,7 +276,7 @@
   07:24 - Dark mode for PDFs
   07:40 - PDFs x Apple Notes
 
-### 7. HOW to CHEAT the Job Interview Game and Land Offers | Interview Hacks
+### 8. HOW to CHEAT the Job Interview Game and Land Offers | Interview Hacks
 - **URL**: [https://www.youtube.com/watch?v=2tl4EjfELZI](https://www.youtube.com/watch?v=2tl4EjfELZI)
 - **Channel**: Savinder Puri
 - **Duration**: 21:05
@@ -328,7 +356,7 @@
   
   Savinder is a recognised figure in the DevOps space and has been speaking at leading industry events worldwide. He is a Global DevOps Ambassador with DevOps Institute and Continuous Delivery Foundation (CDF) Ambassador. He's also authored the widely popular "How do I build a career in DevOps? - A practical handbook to help you start or scale up your career in DevOps", and  "Spirituality & Success - A Guide to Using Spirituality for Success at Home and Work" which are available on Amazon worldwide.
 
-### 8. Introduction to Recursion - Learn In The Best Way
+### 9. Introduction to Recursion - Learn In The Best Way
 - **URL**: [https://www.youtube.com/watch?v=M2uO2nMT0Bk](https://www.youtube.com/watch?v=M2uO2nMT0Bk)
 - **Channel**: Kunal Kushwaha
 - **Duration**: 1:55:49
@@ -379,7 +407,7 @@
   
   #placement #dsa #interviews
 
-### 9. Re 1. Introduction to Recursion | Recursion Tree | Stack Space | Strivers A2Z DSA Course
+### 10. Re 1. Introduction to Recursion | Recursion Tree | Stack Space | Strivers A2Z DSA Course
 - **URL**: [https://www.youtube.com/watch?v=yVdKa8dnKiE](https://www.youtube.com/watch?v=yVdKa8dnKiE)
 - **Channel**: take U forward
 - **Duration**: 22:45
@@ -401,7 +429,7 @@
   
   Join our Discord Channel - https://discord.gg/GgyQAGEdbG
 
-### 10. 🔔 LTI Mindtree Java Interview | 2–7 Years Experience | Java | Java 8 | Spring Boot | Microservices
+### 11. 🔔 LTI Mindtree Java Interview | 2–7 Years Experience | Java | Java 8 | Spring Boot | Microservices
 - **URL**: [https://www.youtube.com/watch?v=BxpG9zTI00k](https://www.youtube.com/watch?v=BxpG9zTI00k)
 - **Channel**: Insights Instructor
 - **Duration**: 39:25
@@ -503,7 +531,7 @@
   
   🔍 #LTIMindtree #LTIMindtreeInterview #JavaDeveloper #CoreJava #Java8 #SpringBoot #Microservices #SQL #CodingRound #SystemDesign #ServiceBasedCompanies #MockInterview #JavaJobs #TechCareers
 
-### 11. Java Interview Experience at LTI Mindtree | Real-Time Questions & Answer
+### 12. Java Interview Experience at LTI Mindtree | Real-Time Questions & Answer
 - **URL**: [https://www.youtube.com/watch?v=ar4l4vz4dcc](https://www.youtube.com/watch?v=ar4l4vz4dcc)
 - **Channel**: RD Automation Learning
 - **Duration**: 28:52
@@ -540,7 +568,7 @@
   #AutomationTesting
   #SeleniumInterview
 
-### 12. Learn SQL Beginner to Advanced in Under 4 Hours
+### 13. Learn SQL Beginner to Advanced in Under 4 Hours
 - **URL**: [https://www.youtube.com/watch?v=OT1RErkfLNQ](https://www.youtube.com/watch?v=OT1RErkfLNQ)
 - **Channel**: Alex The Analyst
 - **Duration**: 4:04:58
@@ -614,7 +642,7 @@
   
   *All opinions or statements in this video are my own and do not reflect the opinion of the company I work for or have ever worked for*
 
-### 13. Chargebacks - 3 Types Of Chargebacks - Friendly Fraud - What Is A Chargeback & Chargeback Protection
+### 14. Chargebacks - 3 Types Of Chargebacks - Friendly Fraud - What Is A Chargeback & Chargeback Protection
 - **URL**: [https://www.youtube.com/watch?v=09ibuR5I3uE](https://www.youtube.com/watch?v=09ibuR5I3uE)
 - **Channel**: BancardSales
 - **Duration**: 7:22
@@ -668,7 +696,7 @@
   
   https://www.youtube.com/watch?v=VUcohLCJy4w
 
-### 14. SQL Full Course for free 🐬
+### 15. SQL Full Course for free 🐬
 - **URL**: [https://www.youtube.com/watch?v=5OdVJbNCSso](https://www.youtube.com/watch?v=5OdVJbNCSso)
 - **Channel**: Bro Code
 - **Duration**: 3:00:00
@@ -720,7 +748,7 @@
   
   This video is the intellectual property of Bro Code. All rights reserved. No part of this video may be reproduced, distributed, or transmitted in any form or by any means, including but not limited to recording, uploading, or other electronic or mechanical methods, without my written permission, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law.
 
-### 15. 99% of Developers Don't Get PostgreSQL
+### 16. 99% of Developers Don't Get PostgreSQL
 - **URL**: [https://www.youtube.com/watch?v=P8rrhZTPEAQ](https://www.youtube.com/watch?v=P8rrhZTPEAQ)
 - **Channel**: The Coding Gopher
 - **Duration**: 12:39
@@ -747,7 +775,7 @@
   https://wealthsimple.com/invite/9AATDX
   (Or use referral code: 𝟵𝗔𝗔𝗧𝗗𝗫)
 
-### 16. 99% Of Devs Don't Understand Spring Boot
+### 17. 99% Of Devs Don't Understand Spring Boot
 - **URL**: [https://www.youtube.com/watch?v=HL5XucT21Zg](https://www.youtube.com/watch?v=HL5XucT21Zg)
 - **Channel**: CodeHead
 - **Duration**: 4:20
@@ -776,7 +804,7 @@
   netflix springboot
   spring initializr
 
-### 17. How I Mastered Data Structures and Algorithms
+### 18. How I Mastered Data Structures and Algorithms
 - **URL**: [https://www.youtube.com/watch?v=F-ao3Q6I2Fc](https://www.youtube.com/watch?v=F-ao3Q6I2Fc)
 - **Channel**: Ashish Pratap Singh
 - **Duration**: 10:44
@@ -828,7 +856,7 @@
   08:36 - How to Retain what you have Learned?
   10:09 - Be Consistent
 
-### 18. you need to learn MCP RIGHT NOW!! (Model Context Protocol)
+### 19. you need to learn MCP RIGHT NOW!! (Model Context Protocol)
 - **URL**: [https://www.youtube.com/watch?v=GuTcle5edjk](https://www.youtube.com/watch?v=GuTcle5edjk)
 - **Channel**: NetworkChuck
 - **Duration**: 38:40
@@ -986,7 +1014,7 @@
   
   #MCP #Docker #AI
 
-### 19. Google Chrome MUST Add This Feature
+### 20. Google Chrome MUST Add This Feature
 - **URL**: [https://www.youtube.com/watch?v=pAe5hTqyQDQ](https://www.youtube.com/watch?v=pAe5hTqyQDQ)
 - **Channel**: ThioJoe
 - **Duration**: 4:17
@@ -1016,7 +1044,7 @@
   ⇨ http://Facebook.com/ThioJoeTV
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 20. If You're in Computer Science, Watch This Now
+### 21. If You're in Computer Science, Watch This Now
 - **URL**: [https://www.youtube.com/watch?v=cGngUYGfU0A](https://www.youtube.com/watch?v=cGngUYGfU0A)
 - **Channel**: The Coding Gopher
 - **Duration**: 7:00
@@ -1045,7 +1073,7 @@
   
   ☆ Don't Click Here: https://shorturl.at/aEr3y
 
-### 21. Data Structure and Algorithm Patterns for LeetCode Interviews – Tutorial
+### 22. Data Structure and Algorithm Patterns for LeetCode Interviews – Tutorial
 - **URL**: [https://www.youtube.com/watch?v=Z_c4byLrNBU](https://www.youtube.com/watch?v=Z_c4byLrNBU)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 1:15:03
@@ -1101,7 +1129,7 @@
   
   Read hundreds of articles on programming: https://freecodecamp.org/news
 
-### 22. Top 6 Coding Interview Concepts (Data Structures & Algorithms)
+### 23. Top 6 Coding Interview Concepts (Data Structures & Algorithms)
 - **URL**: [https://www.youtube.com/watch?v=ft0owvS5tQA](https://www.youtube.com/watch?v=ft0owvS5tQA)
 - **Channel**: NeetCode
 - **Duration**: 10:50
@@ -1135,7 +1163,7 @@
   #coding #interview #concepts
   Disclosure: Some of the links above may be affiliate links, from which I may earn a small commission.
 
-### 23. Microslop Actually Cooked With This
+### 24. Microslop Actually Cooked With This
 - **URL**: [https://www.youtube.com/watch?v=C239-TOg5Fs](https://www.youtube.com/watch?v=C239-TOg5Fs)
 - **Channel**: SleepyCatHey
 - **Duration**: 3:53
@@ -1181,7 +1209,7 @@
   #️⃣ Tags
   #windows11  #powertoys  #productivitysetup
 
-### 24. Claude Text Watermark - The Science behind it!
+### 25. Claude Text Watermark - The Science behind it!
 - **URL**: [https://www.youtube.com/watch?v=FnAqruxx-QE](https://www.youtube.com/watch?v=FnAqruxx-QE)
 - **Channel**: Code Bear
 - **Duration**: 12:16
@@ -1246,7 +1274,7 @@
   
   #Claude #Anthropic #SynthID #AI #LLM #MachineLearning
 
-### 25. Entire INDIAN Banking System in 18 Mins
+### 26. Entire INDIAN Banking System in 18 Mins
 - **URL**: [https://www.youtube.com/watch?v=eBZKJ9Uxjp4](https://www.youtube.com/watch?v=eBZKJ9Uxjp4)
 - **Channel**: HinExp
 - **Duration**: 18:05
@@ -1311,7 +1339,7 @@
   
   **Keywords:** Indian Banking System, RBI Explained, UPI Explained, Banking History India, How Banks Work, Fractional Reserve Banking, CRR, SLR, SBI History, HDFC Bank, ICICI Bank, Banking Reforms 1991, Nationalization of Banks, Indian Economy, Digital India, Banking Explained, Finance Explained, Economics, UPSC Economy, Banking Documentary.
 
-### 26. The best career advice you never got (your boss won't tell you)
+### 27. The best career advice you never got (your boss won't tell you)
 - **URL**: [https://www.youtube.com/watch?v=y1F9YAT6TLs](https://www.youtube.com/watch?v=y1F9YAT6TLs)
 - **Channel**: Matt Huang
 - **Duration**: 23:47
@@ -1340,7 +1368,7 @@
   
   sub count 176,059
 
-### 27. GPT 5.6 is a BEAST
+### 28. GPT 5.6 is a BEAST
 - **URL**: [https://www.youtube.com/watch?v=SettwwX2cCI](https://www.youtube.com/watch?v=SettwwX2cCI)
 - **Channel**: AI Search
 - **Duration**: 25:59
@@ -1385,7 +1413,7 @@
   Mic: Shure SM7B https://amzn.to/3DErjt1
   Audio interface: Scarlett Solo https://amzn.to/3qELMeu
 
-### 28. MySQL: STORED PROCEDURES
+### 29. MySQL: STORED PROCEDURES
 - **URL**: [https://www.youtube.com/watch?v=oagHZwY9JJY](https://www.youtube.com/watch?v=oagHZwY9JJY)
 - **Channel**: Bro Code
 - **Duration**: 8:02
@@ -1429,7 +1457,7 @@
   END $$
   DELIMITER ;
 
-### 29. New #1 open-source AI model is here! GLM 5.2
+### 30. New #1 open-source AI model is here! GLM 5.2
 - **URL**: [https://www.youtube.com/watch?v=6d__WOpZswY](https://www.youtube.com/watch?v=6d__WOpZswY)
 - **Channel**: AI Search
 - **Duration**: 29:57
@@ -1472,7 +1500,7 @@
   Mic: Shure SM7B https://amzn.to/3DErjt1
   Audio interface: Scarlett Solo https://amzn.to/3qELMeu
 
-### 30. This Claude Code Plugin Writes 94% Less Code (ponytail)
+### 31. This Claude Code Plugin Writes 94% Less Code (ponytail)
 - **URL**: [https://www.youtube.com/watch?v=2xuFcmUAQUc](https://www.youtube.com/watch?v=2xuFcmUAQUc)
 - **Channel**: Better Stack
 - **Duration**: 10:07
@@ -1513,7 +1541,7 @@
   08:04 Demo: Caveman + Ponytail Combined
   08:58 Final Verdict
 
-### 31. What the f*ck is .DJVU and how does it work...
+### 32. What the f*ck is .DJVU and how does it work...
 - **URL**: [https://www.youtube.com/watch?v=8ZhyYCSAEs4](https://www.youtube.com/watch?v=8ZhyYCSAEs4)
 - **Channel**: NotHeffley
 - **Duration**: 1:11
@@ -1558,7 +1586,7 @@
   
   plenty of free, open-source apps open them instantly on your phone or laptop.
 
-### 32. STOP Using LeetCode In 2026, DO THIS Instead.
+### 33. STOP Using LeetCode In 2026, DO THIS Instead.
 - **URL**: [https://www.youtube.com/watch?v=T85LFJJ7YGg](https://www.youtube.com/watch?v=T85LFJJ7YGg)
 - **Channel**: Vivek Gupta
 - **Duration**: 7:27
@@ -1619,7 +1647,7 @@
   #️⃣ HASHTAGS
   #coding #programming #softwareengineer
 
-### 33. Online Banking System with Microservices | Course Overview
+### 34. Online Banking System with Microservices | Course Overview
 - **URL**: [https://www.youtube.com/watch?v=e04hIXhz9Q0](https://www.youtube.com/watch?v=e04hIXhz9Q0)
 - **Channel**: Bank Stack
 - **Duration**: 2:04
@@ -1659,7 +1687,7 @@
   #SoftwareArchitecture
   #microservices
 
-### 34. 6 SQL Joins you MUST know! (Animated + Practice)
+### 35. 6 SQL Joins you MUST know! (Animated + Practice)
 - **URL**: [https://www.youtube.com/watch?v=Yh4CrPHVBdE](https://www.youtube.com/watch?v=Yh4CrPHVBdE)
 - **Channel**: Anton Putra
 - **Duration**: 9:47
@@ -1703,7 +1731,7 @@
   
   #sql #sqljoins #rdbms
 
-### 35. Roadmap for Learning SQL
+### 36. Roadmap for Learning SQL
 - **URL**: [https://www.youtube.com/watch?v=yMqldbY2AAg](https://www.youtube.com/watch?v=yMqldbY2AAg)
 - **Channel**: ByteByteGo
 - **Duration**: 4:52
@@ -1725,7 +1753,7 @@
   ABOUT US: 
   Covering topics and trends in large-scale system design, from the authors of the best-selling System Design Interview series.
 
-### 36. Merge Sort Algorithm in Java - Full Tutorial with Source
+### 37. Merge Sort Algorithm in Java - Full Tutorial with Source
 - **URL**: [https://www.youtube.com/watch?v=bOk35XmHPKs](https://www.youtube.com/watch?v=bOk35XmHPKs)
 - **Channel**: Coding with John
 - **Duration**: 23:02
@@ -1778,7 +1806,7 @@
   
   https://codingwithjohn.com
 
-### 37. Quicksort Sort Algorithm in Java - Full Tutorial With Source
+### 38. Quicksort Sort Algorithm in Java - Full Tutorial With Source
 - **URL**: [https://www.youtube.com/watch?v=h8eyY7dIiN4](https://www.youtube.com/watch?v=h8eyY7dIiN4)
 - **Channel**: Coding with John
 - **Duration**: 24:58
@@ -1835,7 +1863,7 @@
   
   https://codingwithjohn.com
 
-### 38. Master Java Collections Framework in 3 Hours 🔥🔥 | Full Course in Depth | For DSA | Java Tutorial
+### 39. Master Java Collections Framework in 3 Hours 🔥🔥 | Full Course in Depth | For DSA | Java Tutorial
 - **URL**: [https://www.youtube.com/watch?v=VE_AAUxTUCY](https://www.youtube.com/watch?v=VE_AAUxTUCY)
 - **Channel**: Riddhi Dutta
 - **Duration**: 2:56:12
@@ -1918,7 +1946,7 @@
   java full stack developer roadmap
   java full stack project
 
-### 39. Linked List Tutorial - Singly + Doubly + Circular (Theory + Code + Implementation)
+### 40. Linked List Tutorial - Singly + Doubly + Circular (Theory + Code + Implementation)
 - **URL**: [https://www.youtube.com/watch?v=58YbpRDc4yw](https://www.youtube.com/watch?v=58YbpRDc4yw)
 - **Channel**: Kunal Kushwaha
 - **Duration**: 1:55:57
@@ -1965,7 +1993,7 @@
   
   #placement #dsa #interviews
 
-### 40. Create a Sudoku Solver In Java In 20 Minutes - Full Tutorial
+### 41. Create a Sudoku Solver In Java In 20 Minutes - Full Tutorial
 - **URL**: [https://www.youtube.com/watch?v=mcXc8Mva2bA](https://www.youtube.com/watch?v=mcXc8Mva2bA)
 - **Channel**: Coding with John
 - **Duration**: 20:25
@@ -2019,7 +2047,7 @@
   
   https://codingwithjohn.com
 
-### 41. Java 25 is here
+### 42. Java 25 is here
 - **URL**: [https://www.youtube.com/watch?v=BOErAo3MJvM](https://www.youtube.com/watch?v=BOErAo3MJvM)
 - **Channel**: Telusko
 - **Duration**: 14:36
@@ -2052,7 +2080,7 @@
   TELUSKO IOS App : https://apple.co/3SsgmU2
   Discord : https://discord.gg/D8hWe9BqfF
 
-### 42. Every Type of API Simply Explained in 9 Minutes!
+### 43. Every Type of API Simply Explained in 9 Minutes!
 - **URL**: [https://www.youtube.com/watch?v=pBASqUbZgkY](https://www.youtube.com/watch?v=pBASqUbZgkY)
 - **Channel**: Codist 
 - **Duration**: 9:54
@@ -2081,7 +2109,7 @@
   
   #RESTAPI #SOAPAPI #gRPC #GraphQL #WebHooks #WebSocket #WebRTC #APIExplained #WebDevelopment #Programming #SoftwareEngineering
 
-### 43. I Interviewed 300 People from Different Salary Brackets | What I Found
+### 44. I Interviewed 300 People from Different Salary Brackets | What I Found
 - **URL**: [https://www.youtube.com/watch?v=umejNI-fafg](https://www.youtube.com/watch?v=umejNI-fafg)
 - **Channel**: Harkirat Singh
 - **Duration**: 11:13
@@ -2113,7 +2141,7 @@
   
   Video Credits ( Edit and Research ) - https://x.com/Alam_YTA
 
-### 44. Static vs Non-Static Variables and Methods In Java - Full Simple Tutorial
+### 45. Static vs Non-Static Variables and Methods In Java - Full Simple Tutorial
 - **URL**: [https://www.youtube.com/watch?v=-Y67pdWHr9Y](https://www.youtube.com/watch?v=-Y67pdWHr9Y)
 - **Channel**: Coding with John
 - **Duration**: 11:29
@@ -2173,7 +2201,7 @@
   
   https://codingwithjohn.com
 
-### 45. Git Will Finally Make Sense After This
+### 46. Git Will Finally Make Sense After This
 - **URL**: [https://www.youtube.com/watch?v=Ala6PHlYjmw](https://www.youtube.com/watch?v=Ala6PHlYjmw)
 - **Channel**: LearnThatStack
 - **Duration**: 13:25
@@ -2216,7 +2244,7 @@
   
   #git #gittutorial #gitforbeginners #programming #coding #developer #softwareengineering #learntocode #gitrebase #gitreset #computerscience #devtools #tech #webdevelopment
 
-### 46. The fastest sorting algorithm
+### 47. The fastest sorting algorithm
 - **URL**: [https://www.youtube.com/watch?v=Y95a-8oNqps](https://www.youtube.com/watch?v=Y95a-8oNqps)
 - **Channel**: Polylog
 - **Duration**: 17:13
@@ -2272,7 +2300,7 @@
   15:38 80,000 Hours
   16:45 Thanks
 
-### 47. How I Optimized my LinkedIn Profile and Got 20+ Interview Calls
+### 48. How I Optimized my LinkedIn Profile and Got 20+ Interview Calls
 - **URL**: [https://www.youtube.com/watch?v=dQ6RNltrXro](https://www.youtube.com/watch?v=dQ6RNltrXro)
 - **Channel**: Ashish Pratap Singh
 - **Duration**: 8:52
@@ -2330,7 +2358,7 @@
   08:19 - Tip 12 - Stay Updated
   08:35 - Conclusion
 
-### 48. Spring Boot Deep Dive | How It Simplifies Java Apps & Microservices
+### 49. Spring Boot Deep Dive | How It Simplifies Java Apps & Microservices
 - **URL**: [https://www.youtube.com/watch?v=xYv3tBvJavM](https://www.youtube.com/watch?v=xYv3tBvJavM)
 - **Channel**: ByteMonk
 - **Duration**: 14:41
@@ -2379,7 +2407,7 @@
   
   #SpringBoot #JavaDevelopment #SystemDesign #SpringFramework #microservices
 
-### 49. 99% of Developers Don't Get Sockets
+### 50. 99% of Developers Don't Get Sockets
 - **URL**: [https://www.youtube.com/watch?v=D26sUZ6DHNQ](https://www.youtube.com/watch?v=D26sUZ6DHNQ)
 - **Channel**: The Coding Gopher
 - **Duration**: 12:05
@@ -2403,7 +2431,7 @@
   
   👩‍💻 Learn to Code: https://scrimba.com/?via=thecodinggopher (20% OFF)
 
-### 50. CI/CD Tutorial using GitHub Actions - Automated Testing & Automated Deployments
+### 51. CI/CD Tutorial using GitHub Actions - Automated Testing & Automated Deployments
 - **URL**: [https://www.youtube.com/watch?v=YLtlz88zrLg](https://www.youtube.com/watch?v=YLtlz88zrLg)
 - **Channel**: Tom Shaw
 - **Duration**: 6:13
@@ -2429,7 +2457,7 @@
   
   Learning CI/CD is one of the most important tips that I have for helping you to become a better programmer!
 
-### 51. How to Learn DSA So Fast It Feels Like Cheating
+### 52. How to Learn DSA So Fast It Feels Like Cheating
 - **URL**: [https://www.youtube.com/watch?v=hFidqBJ7qfI](https://www.youtube.com/watch?v=hFidqBJ7qfI)
 - **Channel**: Manware
 - **Duration**: 6:10
@@ -2470,7 +2498,7 @@
   
   Still reading? You weirdo...
 
-### 52. 5 Simple Steps for Solving Any Recursive Problem
+### 53. 5 Simple Steps for Solving Any Recursive Problem
 - **URL**: [https://www.youtube.com/watch?v=ngCos392W4w](https://www.youtube.com/watch?v=ngCos392W4w)
 - **Channel**: Reducible
 - **Duration**: 21:03
@@ -2494,7 +2522,7 @@
   Cobweb Morning by Kai Engel
   https://freemusicarchive.org/music/Kai_Engel/Chapter_Four__Fall/Kai_Engel_-_Chapter_Four_-_Fall_-_04_Cobweb_Morning
 
-### 53. Java Developer Roadmap 2026
+### 54. Java Developer Roadmap 2026
 - **URL**: [https://www.youtube.com/watch?v=YobSsgqLBwo](https://www.youtube.com/watch?v=YobSsgqLBwo)
 - **Channel**: Telusko Alien
 - **Duration**: 12:52
@@ -2549,7 +2577,7 @@
   
   #java  #javadeveloper  #Javaroadmap #springframework  #springboot  #backenddevelopment  #enterprisejava  #programming  #telusko
 
-### 54. 11 CRAZY Backend Project Ideas That Pushes Your Limits
+### 55. 11 CRAZY Backend Project Ideas That Pushes Your Limits
 - **URL**: [https://www.youtube.com/watch?v=NULWyn8Hqs8](https://www.youtube.com/watch?v=NULWyn8Hqs8)
 - **Channel**: Manware
 - **Duration**: 12:23
@@ -2601,7 +2629,7 @@
   
   Still reading? You weirdo...
 
-### 55. Master Agentic AI with Java Live Course
+### 56. Master Agentic AI with Java Live Course
 - **URL**: [https://www.youtube.com/watch?v=9hUw2j9Y2y0](https://www.youtube.com/watch?v=9hUw2j9Y2y0)
 - **Channel**: Telusko
 - **Duration**: 11:44
@@ -2644,42 +2672,6 @@
   WhatsApp : https://go.telusko.com/whatsapp
   Discord : https://discord.gg/D8hWe9BqfF
 
-### 56. 6 Minutes to Finally Understand SOLID Principles
-- **URL**: [https://www.youtube.com/watch?v=K7iVBAQHN8I](https://www.youtube.com/watch?v=K7iVBAQHN8I)
-- **Channel**: Neural Download
-- **Duration**: 6:16
-- **Views**: 52,060
-- **Likes**: 1,915
-- **Comments**: 44
-- **Thumbnail**: [View Image](https://i.ytimg.com/vi/K7iVBAQHN8I/maxresdefault.jpg)
-- **Description**:
-  Five rules that prevent your code from becoming an unmaintainable nightmare. Most developers get every single one wrong.
-  
-  SRP isn't "one method per class." Open/Closed doesn't mean never modify code. And Liskov Substitution? That Square extends Rectangle example hides a devastating bug.
-  
-  0:00 Intro
-  0:02 The God Class
-  0:53 Single Responsibility
-  2:01 Open/Closed
-  3:05 Liskov Substitution
-  4:18 Interface Segregation + Dependency Inversion
-  6:03 Outro
-  
-  → What you'll learn:
-  → Why a 2000-line God class is a ticking time bomb
-  → The real meaning of "one reason to change"
-  → How polymorphism replaces brittle switch statements
-  → The Square/Rectangle bug that breaks Liskov
-  → Why dependency arrows should point toward abstractions
-  → When SOLID principles actually make your code worse
-  
-  References:
-  → Robert C. Martin — Clean Architecture
-  → Barbara Liskov — "Data Abstraction and Hierarchy" (1987)
-  → Dan North — CUPID: Properties of Good Code
-  
-  #SOLIDPrinciples #CleanCode #SoftwareDesign
-
 ### 57. 6 Minutes to Finally Understand SOLID Principles
 - **URL**: [https://www.youtube.com/watch?v=K7iVBAQHN8I](https://www.youtube.com/watch?v=K7iVBAQHN8I)
 - **Channel**: Neural Download
@@ -2716,7 +2708,43 @@
   
   #SOLIDPrinciples #CleanCode #SoftwareDesign
 
-### 58. Complete Java Development: Spring Boot, Microservices, Spring AI 
+### 58. 6 Minutes to Finally Understand SOLID Principles
+- **URL**: [https://www.youtube.com/watch?v=K7iVBAQHN8I](https://www.youtube.com/watch?v=K7iVBAQHN8I)
+- **Channel**: Neural Download
+- **Duration**: 6:16
+- **Views**: 52,060
+- **Likes**: 1,915
+- **Comments**: 44
+- **Thumbnail**: [View Image](https://i.ytimg.com/vi/K7iVBAQHN8I/maxresdefault.jpg)
+- **Description**:
+  Five rules that prevent your code from becoming an unmaintainable nightmare. Most developers get every single one wrong.
+  
+  SRP isn't "one method per class." Open/Closed doesn't mean never modify code. And Liskov Substitution? That Square extends Rectangle example hides a devastating bug.
+  
+  0:00 Intro
+  0:02 The God Class
+  0:53 Single Responsibility
+  2:01 Open/Closed
+  3:05 Liskov Substitution
+  4:18 Interface Segregation + Dependency Inversion
+  6:03 Outro
+  
+  → What you'll learn:
+  → Why a 2000-line God class is a ticking time bomb
+  → The real meaning of "one reason to change"
+  → How polymorphism replaces brittle switch statements
+  → The Square/Rectangle bug that breaks Liskov
+  → Why dependency arrows should point toward abstractions
+  → When SOLID principles actually make your code worse
+  
+  References:
+  → Robert C. Martin — Clean Architecture
+  → Barbara Liskov — "Data Abstraction and Hierarchy" (1987)
+  → Dan North — CUPID: Properties of Good Code
+  
+  #SOLIDPrinciples #CleanCode #SoftwareDesign
+
+### 59. Complete Java Development: Spring Boot, Microservices, Spring AI 
 - **URL**: [https://www.youtube.com/watch?v=q6z_UCBM5Ek](https://www.youtube.com/watch?v=q6z_UCBM5Ek)
 - **Channel**: Telusko
 - **Duration**: 62:55:08
@@ -2804,7 +2832,7 @@
   WhatsApp : https://go.telusko.com/whatsapp
   Discord : https://discord.gg/D8hWe9BqfF
 
-### 59. Turn Off This Parasite on Every Phone! Developers Don’t Want You to Know This
+### 60. Turn Off This Parasite on Every Phone! Developers Don’t Want You to Know This
 - **URL**: [https://www.youtube.com/watch?v=H92_izcZCSU](https://www.youtube.com/watch?v=H92_izcZCSU)
 - **Channel**: ANDROID MAN
 - **Duration**: 3:04
@@ -2825,7 +2853,7 @@
   https://youtu.be/LdyEffNoi2A
   🟢How to speed up your smartphone's internet Enable this hidden DNS setting: https://youtu.be/FApBXiJHS2A
 
-### 60. Use Local LLMs Already!
+### 61. Use Local LLMs Already!
 - **URL**: [https://www.youtube.com/watch?v=pfxgLX-MxMY](https://www.youtube.com/watch?v=pfxgLX-MxMY)
 - **Channel**: The Art Of The Terminal
 - **Duration**: 56:31
@@ -2867,7 +2895,7 @@
   00:50:41 - Debugging, Editing, OCRing with local LLMs
   00:54:38 - AI: hope, threat or...?
 
-### 61. BS-21. Median of two Sorted Arrays of Different Sizes | Binary Search Approach With Intuition
+### 62. BS-21. Median of two Sorted Arrays of Different Sizes | Binary Search Approach With Intuition
 - **URL**: [https://www.youtube.com/watch?v=F9c7LpRZWVQ](https://www.youtube.com/watch?v=F9c7LpRZWVQ)
 - **Channel**: take U forward
 - **Duration**: 35:00
@@ -2889,7 +2917,7 @@
   
   Join our Discord Channel - https://discord.gg/GgyQAGEdbG
 
-### 62. 20 Windows Settings You Should Change Now!
+### 63. 20 Windows Settings You Should Change Now!
 - **URL**: [https://www.youtube.com/watch?v=AyAO9j_QsK4](https://www.youtube.com/watch?v=AyAO9j_QsK4)
 - **Channel**: ThioJoe
 - **Duration**: 12:33
@@ -2925,7 +2953,7 @@
   10:38 - Bonus: Disable Start Menu Web Results
   11:24 - PSA About Running Commands
 
-### 63. ElevenLabs just got nuked by open source
+### 64. ElevenLabs just got nuked by open source
 - **URL**: [https://www.youtube.com/watch?v=dQ841Pd6YvQ](https://www.youtube.com/watch?v=dQ841Pd6YvQ)
 - **Channel**: Jeff Geerling
 - **Duration**: 3:28
@@ -2946,7 +2974,7 @@
   2nd Channel: https://www.youtube.com/@GeerlingEngineering
   3rd Channel: https://www.youtube.com/@Level2Jeff
 
-### 64. System Design Concepts Course and Interview Prep
+### 65. System Design Concepts Course and Interview Prep
 - **URL**: [https://www.youtube.com/watch?v=F2FmTdLtb_4](https://www.youtube.com/watch?v=F2FmTdLtb_4)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 53:38
@@ -2996,7 +3024,7 @@
   
   Read hundreds of articles on programming: https://freecodecamp.org/news
 
-### 65. Learn SQL Beginner to Advanced in Under 4 Hours
+### 66. Learn SQL Beginner to Advanced in Under 4 Hours
 - **URL**: [https://www.youtube.com/watch?v=OT1RErkfLNQ](https://www.youtube.com/watch?v=OT1RErkfLNQ)
 - **Channel**: Alex The Analyst
 - **Duration**: 4:04:58
@@ -3070,7 +3098,7 @@
   
   *All opinions or statements in this video are my own and do not reflect the opinion of the company I work for or have ever worked for*
 
-### 66. How hackers reverse Math.random()
+### 67. How hackers reverse Math.random()
 - **URL**: [https://www.youtube.com/watch?v=XDsYPXRCXAs](https://www.youtube.com/watch?v=XDsYPXRCXAs)
 - **Channel**: Zanzlanz
 - **Duration**: 15:29
@@ -3137,7 +3165,7 @@
   
   #programming #gamedev #cryptography
 
-### 67. Semi-Legal Ways to Get a CS Job in 2025
+### 68. Semi-Legal Ways to Get a CS Job in 2025
 - **URL**: [https://www.youtube.com/watch?v=uPKfvhY0FX8](https://www.youtube.com/watch?v=uPKfvhY0FX8)
 - **Channel**: Manware
 - **Duration**: 6:39
@@ -3178,7 +3206,7 @@
   
   Still reading? You weirdo...
 
-### 68. Your Android Phone shoots better video than an iPhone.
+### 69. Your Android Phone shoots better video than an iPhone.
 - **URL**: [https://www.youtube.com/watch?v=POvKa8He2TQ](https://www.youtube.com/watch?v=POvKa8He2TQ)
 - **Channel**: AllexB
 - **Duration**: 10:00
@@ -3230,7 +3258,7 @@
   
   Some links in this description may be affiliate links. This is a great way to support the channel directly and helps fund future videos, at no additional cost to you.
 
-### 69. The Most Satisfying Button You’ll Ever See
+### 70. The Most Satisfying Button You’ll Ever See
 - **URL**: [https://www.youtube.com/watch?v=ELevMvaXrm0](https://www.youtube.com/watch?v=ELevMvaXrm0)
 - **Channel**: Snippets Code
 - **Duration**: 2:54
@@ -3250,7 +3278,7 @@
   For Business 💼:
   snippetsdevelop@gmail.com
 
-### 70. Web Components #coding  #programming #javascript
+### 71. Web Components #coding  #programming #javascript
 - **URL**: [https://www.youtube.com/watch?v=bk7dhtZZZBg](https://www.youtube.com/watch?v=bk7dhtZZZBg)
 - **Channel**: Meme Dev
 - **Duration**: 0:38
@@ -3259,7 +3287,7 @@
 - **Comments**: 0
 - **Thumbnail**: [View Image](https://i.ytimg.com/vi/bk7dhtZZZBg/maxresdefault.jpg)
 
-### 71. Gemini 3 is Official: EVERYTHING New!
+### 72. Gemini 3 is Official: EVERYTHING New!
 - **URL**: [https://www.youtube.com/watch?v=CXUv2MMMaug](https://www.youtube.com/watch?v=CXUv2MMMaug)
 - **Channel**: 9to5Google
 - **Duration**: 8:16
@@ -3318,7 +3346,7 @@
   6:14 - General Changes
   6:54 - Closing
 
-### 72. Did Google just kill OpenAI?
+### 73. Did Google just kill OpenAI?
 - **URL**: [https://www.youtube.com/watch?v=bsL7ZnKIAhs](https://www.youtube.com/watch?v=bsL7ZnKIAhs)
 - **Channel**: Fireship
 - **Duration**: 4:06
@@ -3356,7 +3384,7 @@
   - Gemini 3 benchmarks
   - Google Antigravity
 
-### 73. LLMs are in trouble
+### 74. LLMs are in trouble
 - **URL**: [https://www.youtube.com/watch?v=o2s8I6yBrxE](https://www.youtube.com/watch?v=o2s8I6yBrxE)
 - **Channel**: The PrimeTime
 - **Duration**: 11:17
@@ -3382,7 +3410,7 @@
   
   Kinesis Advantage 360: https://bit.ly/Prime-Kinesis
 
-### 74. Why I uninstalled ublock origin, this is WAY better! 
+### 75. Why I uninstalled ublock origin, this is WAY better! 
 - **URL**: [https://www.youtube.com/watch?v=7GeCq1qwqjc](https://www.youtube.com/watch?v=7GeCq1qwqjc)
 - **Channel**: Louis Rossmann
 - **Duration**: 5:54
@@ -3393,7 +3421,7 @@
 - **Description**:
   https://adnauseam.io/
 
-### 75. 21-year old dev destroys LeetCode, gets kicked out of school...
+### 76. 21-year old dev destroys LeetCode, gets kicked out of school...
 - **URL**: [https://www.youtube.com/watch?v=AwZ8PtoqCeU](https://www.youtube.com/watch?v=AwZ8PtoqCeU)
 - **Channel**: Fireship
 - **Duration**: 3:55
@@ -3437,7 +3465,7 @@
   - How do I get a job with a FAANG company?
   - How do people cheat on technical interviews?
 
-### 76. Your Android Phone Tracking You and Listening. TURN THIS OFF
+### 77. Your Android Phone Tracking You and Listening. TURN THIS OFF
 - **URL**: [https://www.youtube.com/watch?v=Es_uQAQkNXo](https://www.youtube.com/watch?v=Es_uQAQkNXo)
 - **Channel**: Useful Things
 - **Duration**: 3:42
@@ -3449,7 +3477,7 @@
   In this video - android settings you need to turn off now or is someone tapping or tracking my android phone. How to turn off or stop tracking  android phone and what to do if  phone spy on you, how to stop android apps from spying or how to stop phone tapping. What to do when  my android phone is hacked or my phone is listening to conversations. ✅Support the channel and unlock bonuses - https://bit.ly/3VwyDAo
   ✅For cooperation email me here - usefulthingsen@gmail.com
 
-### 77. Your Programming Language Can't Understand You...
+### 78. Your Programming Language Can't Understand You...
 - **URL**: [https://www.youtube.com/watch?v=rv3S1HVxwD4](https://www.youtube.com/watch?v=rv3S1HVxwD4)
 - **Channel**: LaurieWired
 - **Duration**: 30:15
@@ -3484,7 +3512,7 @@
   My GitHub of all example code:
   https://github.com/LaurieWired/SyntaxParsingAmbiguities
 
-### 78. Lecture #9: How to Read so that you *Retain* Information
+### 79. Lecture #9: How to Read so that you *Retain* Information
 - **URL**: [https://www.youtube.com/watch?v=uiNB-6SuqVA](https://www.youtube.com/watch?v=uiNB-6SuqVA)
 - **Channel**: Jeffrey Kaplan
 - **Duration**: 23:20
@@ -3498,7 +3526,7 @@
   
   This is the ninth in a series of lectures, intended for first-year college students, tentatively titled "How to Do Well in College." This lecture, however, applies to anyone who reads anything. In it, I recommend a specific version of marginalia, whereby one summarizes information in the margins of texts. This forces the reader to engage with the meaning or content of what they are reading and therefore absorb the material. I also tell a story about an economics course that I took in college, and there is a bonus rant about how speed reading is a scam.
 
-### 79. Google GAVE Gemini Access to Your Apps on Android! Do THIS to Block it!!!
+### 80. Google GAVE Gemini Access to Your Apps on Android! Do THIS to Block it!!!
 - **URL**: [https://www.youtube.com/watch?v=XdThsNhoP8Y](https://www.youtube.com/watch?v=XdThsNhoP8Y)
 - **Channel**: Doug Lynch is Explaining Android
 - **Duration**: 10:17
@@ -3570,7 +3598,7 @@
   Fast Charger - https://amzn.to/3rtBsC6
   USB-C Cable - https://amzn.to/2OqlTvi
 
-### 80. Master ChatGPT in 1 minute‼️
+### 81. Master ChatGPT in 1 minute‼️
 - **URL**: [https://www.youtube.com/watch?v=IBTvDBfX5EM](https://www.youtube.com/watch?v=IBTvDBfX5EM)
 - **Channel**: Mr Techpedia
 - **Duration**: 0:37
@@ -3579,7 +3607,7 @@
 - **Comments**: 100
 - **Thumbnail**: [View Image](https://i.ytimg.com/vi/IBTvDBfX5EM/maxresdefault.jpg)
 
-### 81. Cursor 2.0 is here... 5 things you didn't know it can do
+### 82. Cursor 2.0 is here... 5 things you didn't know it can do
 - **URL**: [https://www.youtube.com/watch?v=HIp8sFB2GGw](https://www.youtube.com/watch?v=HIp8sFB2GGw)
 - **Channel**: Fireship
 - **Duration**: 4:36
@@ -3622,7 +3650,7 @@
   - Parallel Agents
   - In-editor Bugbot
 
-### 82. AI INTERVIEW CHEATING ON THE RISE (AND I SHOW YOU HOW)
+### 83. AI INTERVIEW CHEATING ON THE RISE (AND I SHOW YOU HOW)
 - **URL**: [https://www.youtube.com/watch?v=1LKruiR_4hA](https://www.youtube.com/watch?v=1LKruiR_4hA)
 - **Channel**: Joshua Fluke
 - **Duration**: 10:19
@@ -3661,7 +3689,7 @@
   
   So if you’ve ever been ghosted after talking to a glorified chatbot, this one’s for you.
 
-### 83. Introduction to Recursion - Learn In The Best Way
+### 84. Introduction to Recursion - Learn In The Best Way
 - **URL**: [https://www.youtube.com/watch?v=M2uO2nMT0Bk](https://www.youtube.com/watch?v=M2uO2nMT0Bk)
 - **Channel**: Kunal Kushwaha
 - **Duration**: 1:55:49
@@ -3712,7 +3740,7 @@
   
   #placement #dsa #interviews
 
-### 84. How to make vibe coding not suck…
+### 85. How to make vibe coding not suck…
 - **URL**: [https://www.youtube.com/watch?v=PLKrSVuT-Dg](https://www.youtube.com/watch?v=PLKrSVuT-Dg)
 - **Channel**: Fireship
 - **Duration**: 5:44
@@ -3766,7 +3794,7 @@
   - Programming with ai
   - Best MCP servers for developers
 
-### 85. What every Entry-Level Software Engineer should know right now?
+### 86. What every Entry-Level Software Engineer should know right now?
 - **URL**: [https://www.youtube.com/watch?v=yeHNPnfiYcA](https://www.youtube.com/watch?v=yeHNPnfiYcA)
 - **Channel**: Anuj Kumar Sharma
 - **Duration**: 15:18
@@ -3805,7 +3833,7 @@
   
   #ai #softwareengineering #entryleveljobs
 
-### 86. EXACTLY How To Negotiate Your Salary: Watch and Learn
+### 87. EXACTLY How To Negotiate Your Salary: Watch and Learn
 - **URL**: [https://www.youtube.com/watch?v=kBIN2h16Rc4](https://www.youtube.com/watch?v=kBIN2h16Rc4)
 - **Channel**: Full Disclosure
 - **Duration**: 12:12
@@ -3828,7 +3856,7 @@
   - Full Disclosure:  https://www.instagram.com/fulldisclosure.ig/
   - Loveena Kamath: https://www.instagram.com/loveenakamath/
 
-### 87. You're Using AI WRONG - Surprising Capabilities You Didn't Know
+### 88. You're Using AI WRONG - Surprising Capabilities You Didn't Know
 - **URL**: [https://www.youtube.com/watch?v=YDiVl9q08DY](https://www.youtube.com/watch?v=YDiVl9q08DY)
 - **Channel**: ThioJoe
 - **Duration**: 5:50
@@ -3853,7 +3881,7 @@
   3:52 - Unicode Inspector
   4:15 - GitHub Repo Explorer
 
-### 88. Don't start solving leetcode problems without knowing those patterns
+### 89. Don't start solving leetcode problems without knowing those patterns
 - **URL**: [https://www.youtube.com/watch?v=AbYEvu7NkUY](https://www.youtube.com/watch?v=AbYEvu7NkUY)
 - **Channel**: CodeRaw
 - **Duration**: 5:05
@@ -3876,7 +3904,7 @@
   03:55 Linked List Reversal
   04:55 Outro
 
-### 89. Nobody Understands Online Privacy.
+### 90. Nobody Understands Online Privacy.
 - **URL**: [https://www.youtube.com/watch?v=H414XdcbC4Q](https://www.youtube.com/watch?v=H414XdcbC4Q)
 - **Channel**: Eric Murphy
 - **Duration**: 14:11
@@ -3912,7 +3940,7 @@
   13:16 Can we improve discussions about privacy?
   14:00 Conclusion
 
-### 90. Digital Bank API Roadmap: A Step-by-Step Guide to Enterprise Architecture
+### 91. Digital Bank API Roadmap: A Step-by-Step Guide to Enterprise Architecture
 - **URL**: [https://www.youtube.com/watch?v=qB2JO_rp3pc](https://www.youtube.com/watch?v=qB2JO_rp3pc)
 - **Channel**: Bank Stack
 - **Duration**: 1:30
@@ -3952,7 +3980,7 @@
   
   #BankStack #DigitalBank #SpringBoot #Auth0 #Kubernetes #Microservices #OpenBanking #FDX #Payments #RTR #AFT #BillPay #Fintech
 
-### 91. I Made a 404 Page That Lets You Set it on Fire
+### 92. I Made a 404 Page That Lets You Set it on Fire
 - **URL**: [https://www.youtube.com/watch?v=MS9I97-nbTM](https://www.youtube.com/watch?v=MS9I97-nbTM)
 - **Channel**: Patrick Gillespie
 - **Duration**: 1:59
@@ -3967,7 +3995,7 @@
   
   https://fabiensanglard.net/doom_fire_psx/ - Blog entry that details how the Doom Fire algorithm works.
 
-### 92. this website is insane (stack explained)
+### 93. this website is insane (stack explained)
 - **URL**: [https://www.youtube.com/watch?v=HzL65tTeANs](https://www.youtube.com/watch?v=HzL65tTeANs)
 - **Channel**: Syntax
 - **Duration**: 14:29
@@ -4007,7 +4035,7 @@
   
   #webdevelopment #webdeveloper #javascript #syntax #syntaxfm #webdev
 
-### 93. Your Phone’s Camera is Always on and Spying on you. Turn this OFF!
+### 94. Your Phone’s Camera is Always on and Spying on you. Turn this OFF!
 - **URL**: [https://www.youtube.com/watch?v=JfFYyUvCSS8](https://www.youtube.com/watch?v=JfFYyUvCSS8)
 - **Channel**: Useful Things
 - **Duration**: 5:27
@@ -4020,7 +4048,7 @@
   ✅Support the channel and unlock bonuses - https://bit.ly/3VwyDAo
   ✅For cooperation email me here - usefulthingsen@gmail.com
 
-### 94. The Biggest Windows Update for 2025 is Here!
+### 95. The Biggest Windows Update for 2025 is Here!
 - **URL**: [https://www.youtube.com/watch?v=bkWsztUebkI](https://www.youtube.com/watch?v=bkWsztUebkI)
 - **Channel**: Sillycorns
 - **Duration**: 7:06
@@ -4045,7 +4073,7 @@
   
   #Sillycorns
 
-### 95. n8n will change your life as a developer...
+### 96. n8n will change your life as a developer...
 - **URL**: [https://www.youtube.com/watch?v=bS9R6aCVEzw](https://www.youtube.com/watch?v=bS9R6aCVEzw)
 - **Channel**: Fireship
 - **Duration**: 5:56
@@ -4087,7 +4115,7 @@
   - Crazy ways to use n8n
   -  n8n Linux VPS install
 
-### 96. Why 95% NEVER Get Rich (You Will)
+### 97. Why 95% NEVER Get Rich (You Will)
 - **URL**: [https://www.youtube.com/watch?v=GVzpEoggYRY](https://www.youtube.com/watch?v=GVzpEoggYRY)
 - **Channel**: MindFlow
 - **Duration**: 11:30
@@ -4144,7 +4172,7 @@
   
   #responsibility #ownership #choosewisely #personalgrowth #selfimprovement #mentalhealth
 
-### 97. Applying Junior Developer Jobs in 2025 Be Like
+### 98. Applying Junior Developer Jobs in 2025 Be Like
 - **URL**: [https://www.youtube.com/watch?v=VWWbLykNKgI](https://www.youtube.com/watch?v=VWWbLykNKgI)
 - **Channel**: Developer Timeline
 - **Duration**: 1:23
@@ -4162,7 +4190,7 @@
   Join this channel to get access to perks:
   https://www.youtube.com/channel/UCEwYRHE5ZAOMfUaIpCQvjEQ/join
 
-### 98. You Were the Smart Kid. So Why Do You Feel So Lost Now?
+### 99. You Were the Smart Kid. So Why Do You Feel So Lost Now?
 - **URL**: [https://www.youtube.com/watch?v=U4PsIm9dDvs](https://www.youtube.com/watch?v=U4PsIm9dDvs)
 - **Channel**: Let's Talk Psychology Podcast
 - **Duration**: 10:01
@@ -4188,7 +4216,7 @@
   
   👇 If something here resonates, leave a comment. I’d love to hear what part stood out to you.
 
-### 99. 70 Leetcode problems in 5+ hours (every data structure) (full tutorial)
+### 100. 70 Leetcode problems in 5+ hours (every data structure) (full tutorial)
 - **URL**: [https://www.youtube.com/watch?v=lvO88XxNAzs](https://www.youtube.com/watch?v=lvO88XxNAzs)
 - **Channel**: stoney codes
 - **Duration**: 5:27:20
@@ -4280,7 +4308,7 @@
   5:20:42 Course Schedule
   5:26:43 Outro
 
-### 100. The Most Common Mistakes Junior Devs Do
+### 101. The Most Common Mistakes Junior Devs Do
 - **URL**: [https://www.youtube.com/watch?v=p8ghbz2WPJ4](https://www.youtube.com/watch?v=p8ghbz2WPJ4)
 - **Channel**: CodeHead
 - **Duration**: 4:21
@@ -4294,7 +4322,7 @@
   👉I made a Discord server for all of you code heads to join: https://discord.gg/MfCKFK2fTe
   👉Buy this tired Code Head a ☕: https://buymeacoffee.com/codehead
 
-### 101. What Actually Matters in Your 20s (It’s Not What You Think)
+### 102. What Actually Matters in Your 20s (It’s Not What You Think)
 - **URL**: [https://www.youtube.com/watch?v=PB-Fb_5u97Q](https://www.youtube.com/watch?v=PB-Fb_5u97Q)
 - **Channel**: MindFlow
 - **Duration**: 17:07
@@ -4347,7 +4375,7 @@
   
   #choosewisely #simpleguide #personalgrowth #selfimprovement #mentalhealth
 
-### 102. Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU
+### 103. Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU
 - **URL**: [https://www.youtube.com/watch?v=w4rG5GY9IlA](https://www.youtube.com/watch?v=w4rG5GY9IlA)
 - **Channel**: TEDx Talks
 - **Duration**: 12:27
@@ -4382,7 +4410,7 @@
   
   #tedxcstu2025 #TEDxTalks #ArtificialIntelligence #Innovation #PersonalGrowth Raymond Fu is a veteran technologist and serial entrepreneur with deep roots in the software industry. In this insightful talk, he tackles a critical question facing today’s workforce: How do we learn software engineering in the age of AI? With firsthand experience leading innovation across startups and tech companies, Raymond shares practical ideas on what students can do to become successful engineers and thrive in an AI-driven world. This talk was given at a TEDx event using the TED conference format but independently organized by a local community. Learn more at https://www.ted.com/tedx
 
-### 103. 3 Years Interview Experience | Java | Spring Boot | Microservices | SQL
+### 104. 3 Years Interview Experience | Java | Spring Boot | Microservices | SQL
 - **URL**: [https://www.youtube.com/watch?v=zbGt6LXEp-I](https://www.youtube.com/watch?v=zbGt6LXEp-I)
 - **Channel**: Insights Instructor
 - **Duration**: 29:46
@@ -4408,7 +4436,7 @@
   
   #WiproInterview #JavaDeveloper #SpringBoot #Microservices #SQL #TechInterview #JavaInterviewQuestions #CareerTips #SoftwareDeveloper #WiproCareers #mockinterview #WiproJobs #Java8Interview #InterviewPreparation
 
-### 104. 3-6 Years Interview Experience | Java | Spring Boot | Microservices
+### 105. 3-6 Years Interview Experience | Java | Spring Boot | Microservices
 - **URL**: [https://www.youtube.com/watch?v=k_hPLaP6Fas](https://www.youtube.com/watch?v=k_hPLaP6Fas)
 - **Channel**: Insights Instructor
 - **Duration**: 29:50
@@ -4440,7 +4468,7 @@
   
   #HappiestMindsInterview #JavaDeveloper #SpringBoot #Microservices #TechInterview #JavaInterviewQuestions #SoftwareDeveloper #HappiestMindsCareers #CareerGrowth #CareerAdvice #mockinterview
 
-### 105. How To Debug Java Code The Right Way - Eclipse Debugger Full Tutorial
+### 106. How To Debug Java Code The Right Way - Eclipse Debugger Full Tutorial
 - **URL**: [https://www.youtube.com/watch?v=aqcJsKdjjvU](https://www.youtube.com/watch?v=aqcJsKdjjvU)
 - **Channel**: Coding with John
 - **Duration**: 22:18
@@ -4497,7 +4525,7 @@
   
   https://codingwithjohn.com
 
-### 106. MUST KNOW junior role JAVA interview questions
+### 107. MUST KNOW junior role JAVA interview questions
 - **URL**: [https://www.youtube.com/watch?v=auCdqGdn2as](https://www.youtube.com/watch?v=auCdqGdn2as)
 - **Channel**: Keep On Coding
 - **Duration**: 42:15
@@ -4537,7 +4565,7 @@
   37:09 ArrayLists
   38:53 Comparator vs Comparable
 
-### 107. Where are the Junior Dev Jobs in 2025?
+### 108. Where are the Junior Dev Jobs in 2025?
 - **URL**: [https://www.youtube.com/watch?v=qUWg9w6tJJQ](https://www.youtube.com/watch?v=qUWg9w6tJJQ)
 - **Channel**: Stefan Mischook
 - **Duration**: 12:41
@@ -4628,7 +4656,7 @@
   
   #mentoring #codecourses #unclestef #juniordeveloper #juniordev
 
-### 108. If I Had to Crack Placements in Just 3 Months (Here's EXACTLY What I'd Do)
+### 109. If I Had to Crack Placements in Just 3 Months (Here's EXACTLY What I'd Do)
 - **URL**: [https://www.youtube.com/watch?v=2pG8rgl_omc](https://www.youtube.com/watch?v=2pG8rgl_omc)
 - **Channel**: Akshay Saini
 - **Duration**: 1:14:37
@@ -4660,7 +4688,7 @@
   
   - Akshay Saini
 
-### 109. Java Full Course for free ☕
+### 110. Java Full Course for free ☕
 - **URL**: [https://www.youtube.com/watch?v=xTtL8E4LzTQ](https://www.youtube.com/watch?v=xTtL8E4LzTQ)
 - **Channel**: Bro Code
 - **Duration**: 12:00:00
@@ -4753,7 +4781,7 @@
   *Copyright Disclaimer*:
   This video is the intellectual property of Bro Code. All rights reserved. No part of this video may be reproduced, distributed, or transmitted in any form or by any means, including but not limited to recording, uploading, or other electronic or mechanical methods, without my written permission, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law.
 
-### 110. The ONLY way to become fluent in ENGLISH
+### 111. The ONLY way to become fluent in ENGLISH
 - **URL**: [https://www.youtube.com/watch?v=bo47JoSxl1s](https://www.youtube.com/watch?v=bo47JoSxl1s)
 - **Channel**: Volka English
 - **Duration**: 5:35
@@ -4827,7 +4855,7 @@
   
   American pronunciation, British vs. American pronunciation, English pronunciation tips, Master English pronunciation, How to pronounce words correctly, Correct English pronunciation, Speak English fluently, Speak like a native speaker, Speak like an American, How to speak English, How to pronounce in English, Conversational English, Conversation in English, English grammar, Basic grammar, Intermediate English, Advanced English, English lesson, English class, English for Spanish speakers, English for Asian people, Study English, Learn beginner English, Canadian English, English accent, Learn English with this vlog, English vlog, English speaker, Comprehensible input, Improve English pronunciation, Daily English conversation, Real-life English practice, English listening practice, Natural English speaking, Native speaker English, Fluent English speaking, Everyday English phrases, Learn English naturally, Speak English with confidence, English language learning, English subtitles, English conversation practice, How to sound like a native, Improve your accent, Learn English from real-life conversations, Best way to learn English, Practical English speaking skills, english comprehensible input for esl leaners, english vlog, learn english, how to learn english, how to learn english, easy way to learn english, fast way to learn english, best way to learn english, fastest way to learn english, learn english, how i would learn english,
 
-### 111. ❌ Don't Run Behind 500 LEETCODE Problems ❌ Focus on QPCD
+### 112. ❌ Don't Run Behind 500 LEETCODE Problems ❌ Focus on QPCD
 - **URL**: [https://www.youtube.com/watch?v=awddneKbFIk](https://www.youtube.com/watch?v=awddneKbFIk)
 - **Channel**: Striver
 - **Duration**: 8:31
@@ -4852,7 +4880,7 @@
   
   Find all the links here: https://linktr.ee/takeUforward
 
-### 112. Why You SHOULD Learn Spring Boot
+### 113. Why You SHOULD Learn Spring Boot
 - **URL**: [https://www.youtube.com/watch?v=nKE8pqvhrs8](https://www.youtube.com/watch?v=nKE8pqvhrs8)
 - **Channel**: CodeHead
 - **Duration**: 2:34
@@ -4867,7 +4895,7 @@
   
   #SpringBoot #Java #BackendDevelopment #WebDevelopment #CodingMemes #ProgrammingHumor #ExpressJs #Django #RubyOnRails #SoftwareEngineering #Fireship #DevMeme #Microservices #TechRoast #FullStack #EnterpriseSoftware
 
-### 113. Disable This Browser Setting Now!  (All Browsers)
+### 114. Disable This Browser Setting Now!  (All Browsers)
 - **URL**: [https://www.youtube.com/watch?v=i7qlZeDt9o4](https://www.youtube.com/watch?v=i7qlZeDt9o4)
 - **Channel**: ThioJoe
 - **Duration**: 10:32
@@ -4912,7 +4940,7 @@
   9:21 - Can’t Do it in Firefox Mobile
   9:31 - Safari Browser Requires Lockdown Mode
 
-### 114. stylus extension: custom theme ANY website (Firefox or Chrome)
+### 115. stylus extension: custom theme ANY website (Firefox or Chrome)
 - **URL**: [https://www.youtube.com/watch?v=n38JiboEh6w](https://www.youtube.com/watch?v=n38JiboEh6w)
 - **Channel**: Bread on Penguins
 - **Duration**: 8:38
@@ -4933,7 +4961,7 @@
   Get started writing your own CSS styles: https://github.com/openstyles/stylus/wiki/Writing-styles
   UserCSS guide: https://github.com/openstyles/stylus/wiki/Writing-UserCSS
 
-### 115. How to build logics in programming
+### 116. How to build logics in programming
 - **URL**: [https://www.youtube.com/watch?v=HbNfCM4ilBQ](https://www.youtube.com/watch?v=HbNfCM4ilBQ)
 - **Channel**: Chai aur Code
 - **Duration**: 10:04
@@ -4953,7 +4981,7 @@
   Instagram pe yaha paaye jaate h:
   https://www.instagram.com/hiteshchoudharyofficial/
 
-### 116. Why Systems Thinking Is the Most Powerful Tech Skill
+### 117. Why Systems Thinking Is the Most Powerful Tech Skill
 - **URL**: [https://www.youtube.com/watch?v=hMarCPjGEuw](https://www.youtube.com/watch?v=hMarCPjGEuw)
 - **Channel**: Tiff In Tech
 - **Duration**: 7:22
@@ -4982,7 +5010,7 @@
   
   🎯 Whether you’re an engineer, product manager, founder, or curious builder—this might be the skill that changes how you think.
 
-### 117. The Last Dynamic Programming Video You'll Need to Watch
+### 118. The Last Dynamic Programming Video You'll Need to Watch
 - **URL**: [https://www.youtube.com/watch?v=9k31KcQmS_U](https://www.youtube.com/watch?v=9k31KcQmS_U)
 - **Channel**: AlgoMonster
 - **Duration**: 1:24:08
@@ -5012,7 +5040,7 @@
   LeetCode 1395. Count Number of Teams
   LeetCode 416. Partition Equal Subset Sum (Knapsack and Coin Change Problem)
 
-### 118. I Fixed Windows Sandbox's Biggest Problem
+### 119. I Fixed Windows Sandbox's Biggest Problem
 - **URL**: [https://www.youtube.com/watch?v=510O-FkGv6U](https://www.youtube.com/watch?v=510O-FkGv6U)
 - **Channel**: ThioJoe
 - **Duration**: 5:11
@@ -5031,7 +5059,7 @@
   1:57 - I Didn’t Stop There
   3:26 - How the Microsoft Store Installer Script Works
 
-### 119. Java Spring Boot 3 Years Experience Interview
+### 120. Java Spring Boot 3 Years Experience Interview
 - **URL**: [https://www.youtube.com/watch?v=JXOwT86h0gg](https://www.youtube.com/watch?v=JXOwT86h0gg)
 - **Channel**: GenZ Career
 - **Duration**: 23:32
@@ -5052,7 +5080,7 @@
   
   Please fill out the Mock Interview participation form below and subscribe to our channel (This mock interview is for subscribers only): https://forms.gle/TU6i3ZgfndDH4Qn86
 
-### 120. Make your GPU faster for $7 (REAL)
+### 121. Make your GPU faster for $7 (REAL)
 - **URL**: [https://www.youtube.com/watch?v=lCKbt8hBYAo](https://www.youtube.com/watch?v=lCKbt8hBYAo)
 - **Channel**: Linus Tech Tips
 - **Duration**: 24:07
@@ -5104,7 +5132,7 @@
   23:09 Sponsor
   23:57 Credits
 
-### 121. Coding is Useless… Until You Do This ...  | Coding & AI in 2025
+### 122. Coding is Useless… Until You Do This ...  | Coding & AI in 2025
 - **URL**: [https://www.youtube.com/watch?v=QBOS1BMdf24](https://www.youtube.com/watch?v=QBOS1BMdf24)
 - **Channel**: Savinder Puri
 - **Duration**: 18:09
@@ -5160,7 +5188,7 @@
   Savinder is a recognised figure in the DevOps space and has been speaking at leading industry events worldwide. He is a Global DevOps Ambassador with DevOps Institute and Continuous Delivery Foundation (CDF) Ambassador. He's also authored the widely popular "How do I build a career in DevOps? - A practical handbook to help you start or scale up your career in DevOps", and  "Spirituality & Success - A Guide to Using Spirituality for Success at Home and Work" which are available on Amazon worldwide.
   --------------------------------------------------------------------------------------------------------------------------------
 
-### 122. Top Java Interview Questions TO GET YOU HIRED in 2026 |Java Interview Preparation Guide |Intellipaat
+### 123. Top Java Interview Questions TO GET YOU HIRED in 2026 |Java Interview Preparation Guide |Intellipaat
 - **URL**: [https://www.youtube.com/watch?v=4Ib9amXl4gI](https://www.youtube.com/watch?v=4Ib9amXl4gI)
 - **Channel**: Intellipaat
 - **Duration**: 1:00:50
@@ -5254,7 +5282,7 @@
   
   📚For more information, please write back to us at sales@intellipaat.com or call us at IND: +91-7022374614 / US : 1-800-216-8930
 
-### 123. This new AI is powerful and uncensored… Let’s run it
+### 124. This new AI is powerful and uncensored… Let’s run it
 - **URL**: [https://www.youtube.com/watch?v=GyllRd2E6fg](https://www.youtube.com/watch?v=GyllRd2E6fg)
 - **Channel**: Fireship
 - **Duration**: 4:37
@@ -5298,7 +5326,7 @@
   - What is a mixture of experts AI model?
   - How do you fine tune your own AI models?
 
-### 124. Sorting: Bubble, Insertion, Selection, Merge, Quick, Counting Sort - DSA Course in Python Lecture 10
+### 125. Sorting: Bubble, Insertion, Selection, Merge, Quick, Counting Sort - DSA Course in Python Lecture 10
 - **URL**: [https://www.youtube.com/watch?v=gcRUIO-8r3U](https://www.youtube.com/watch?v=gcRUIO-8r3U)
 - **Channel**: Greg Hogg
 - **Duration**: 41:41
@@ -5391,7 +5419,7 @@
   - ML w/ Andrew Ng: https://www.coursera.org/specializations/machine-learning-introduction
   - Deep Learning w/ Andrew Ng: https://imp.i384100.net/a1kjJj
 
-### 125. 3-7 Years Interview Experience | Java | Spring Boot | Microservices | Maven | SQL
+### 126. 3-7 Years Interview Experience | Java | Spring Boot | Microservices | Maven | SQL
 - **URL**: [https://www.youtube.com/watch?v=I8vcwnn6Qc8](https://www.youtube.com/watch?v=I8vcwnn6Qc8)
 - **Channel**: Insights Instructor
 - **Duration**: 32:02
@@ -5422,7 +5450,7 @@
   
   #CGIInterview #JavaDeveloper #SpringBoot #Microservices #Maven #SQL #TechInterview #JavaInterviewQuestions #SoftwareDeveloper #CGICareers #CareerGrowth #CareerAdvice #mockinterview
 
-### 126. Git Merge vs Rebase Explained Visually | Which One Should You Use?
+### 127. Git Merge vs Rebase Explained Visually | Which One Should You Use?
 - **URL**: [https://www.youtube.com/watch?v=cjSjlHUmaBU](https://www.youtube.com/watch?v=cjSjlHUmaBU)
 - **Channel**: ByteMonk
 - **Duration**: 6:22
@@ -5473,7 +5501,7 @@
   
   #Git #VersionControl #GitTutorial #GitRebase #GitMerge #ByteMonk
 
-### 127. Git Mastery Crash Course | From First Commit to Big Tech Workflows
+### 128. Git Mastery Crash Course | From First Commit to Big Tech Workflows
 - **URL**: [https://www.youtube.com/watch?v=HMoZ5cYzU4I](https://www.youtube.com/watch?v=HMoZ5cYzU4I)
 - **Channel**: ByteMonk
 - **Duration**: 14:43
@@ -5523,7 +5551,7 @@
   
   #Git #VersionControl #GitTutorial #GitFlow #TrunkBasedDevelopment #DevTools #BigTechEngineering #GitMastery
 
-### 128. Browser extensions sell what you view to AI companies, GNOME funding - Linux Weekly News
+### 129. Browser extensions sell what you view to AI companies, GNOME funding - Linux Weekly News
 - **URL**: [https://www.youtube.com/watch?v=_4HpSKyQ0JE](https://www.youtube.com/watch?v=_4HpSKyQ0JE)
 - **Channel**: The Linux Experiment
 - **Duration**: 25:37
@@ -5602,7 +5630,7 @@
   German court finds Meta's tracking illegal 
   https://therecord.media/german-court-meta-tracking-tech
 
-### 129. You Have Been Using Git The WRONG Way
+### 130. You Have Been Using Git The WRONG Way
 - **URL**: [https://www.youtube.com/watch?v=nzrU9xPPF80](https://www.youtube.com/watch?v=nzrU9xPPF80)
 - **Channel**: CodeHead
 - **Duration**: 5:13
@@ -5618,7 +5646,7 @@
   
   Buy this tired Code Head a ☕: https://buymeacoffee.com/codehead
 
-### 130. The BEST Job Interview Moments | Got Instant Offers | High Paying Job Offers
+### 131. The BEST Job Interview Moments | Got Instant Offers | High Paying Job Offers
 - **URL**: [https://www.youtube.com/watch?v=gfoqygqCW38](https://www.youtube.com/watch?v=gfoqygqCW38)
 - **Channel**: Savinder Puri
 - **Duration**: 17:23
@@ -5708,7 +5736,7 @@
   
   #interviewtips, #jobinterview, #careeradvice, #interviewmistakes, #jobsearch, #interviewskills, #getthejob, #careercoach, #jobpreparation, #interviewsuccess
 
-### 131. My WORST Job Recruiting Experience EVER | Interview Fails
+### 132. My WORST Job Recruiting Experience EVER | Interview Fails
 - **URL**: [https://www.youtube.com/watch?v=r3YPYdSP-yU](https://www.youtube.com/watch?v=r3YPYdSP-yU)
 - **Channel**: Savinder Puri
 - **Duration**: 16:48
@@ -5787,7 +5815,7 @@
   
   #interviewtips, #jobinterview, #interviewmistakes, #careeradvice, #jobsearch
 
-### 132. Get Hired FAST in 2025 with This SECRET Job Search Hack
+### 133. Get Hired FAST in 2025 with This SECRET Job Search Hack
 - **URL**: [https://www.youtube.com/watch?v=mbxgyFLUeV8](https://www.youtube.com/watch?v=mbxgyFLUeV8)
 - **Channel**: Savinder Puri
 - **Duration**: 22:06
@@ -5860,7 +5888,7 @@
   
    #career #jobsearch #jobs #jobinterview #job
 
-### 133. 14 DevTools Tricks That`ll Make You a Better Developer
+### 134. 14 DevTools Tricks That`ll Make You a Better Developer
 - **URL**: [https://www.youtube.com/watch?v=pw14NzfYPa8](https://www.youtube.com/watch?v=pw14NzfYPa8)
 - **Channel**: camelCase
 - **Duration**: 10:32
@@ -5894,7 +5922,7 @@
   📜 Legal:
   Music License Codes: VOINKK4VUN4TLJ6C, VX5YXVKM8I8FSXA8, OHRMTVXNJQP3895M, OTQRUBEYV0BESSYT
 
-### 134. The Most Useful Hidden Chrome Settings & Flags
+### 135. The Most Useful Hidden Chrome Settings & Flags
 - **URL**: [https://www.youtube.com/watch?v=wMe3SPBJ6iQ](https://www.youtube.com/watch?v=wMe3SPBJ6iQ)
 - **Channel**: ThioJoe
 - **Duration**: 7:23
@@ -5916,7 +5944,7 @@
   5:01 - Design Mode
   5:49 - Simulated Phone Mode
 
-### 135. Chrome Security Settings You'll Want to Change
+### 136. Chrome Security Settings You'll Want to Change
 - **URL**: [https://www.youtube.com/watch?v=9nl6hO0ECgM](https://www.youtube.com/watch?v=9nl6hO0ECgM)
 - **Channel**: ThioJoe
 - **Duration**: 19:42
@@ -5954,7 +5982,7 @@
   18:26 - Deprecate the Unload Event
   18:54 - If You Can’t Find One
 
-### 136. 16 Useful Apps That Make Windows 11 Feel Truly Native
+### 137. 16 Useful Apps That Make Windows 11 Feel Truly Native
 - **URL**: [https://www.youtube.com/watch?v=r3WuwTYNsUk](https://www.youtube.com/watch?v=r3WuwTYNsUk)
 - **Channel**: Tech With Mobin
 - **Duration**: 20:55
@@ -6026,7 +6054,7 @@
   
   Explore the exciting world of software, AI-driven websites, and cutting-edge technology on my channel! I focus on introducing the latest software tools, showcasing innovative AI platforms, and breaking down complex tech trends to make them accessible to everyone. You'll find a wealth of free resources to help you navigate the digital landscape, discover powerful AI websites, and stay updated on the latest tech developments. My mission is to provide top-quality content that empowers you to harness the potential of software and AI, bringing the best of tech right to your fingertips.
 
-### 137. No Bullsh*t Guide to Making Modern Websites
+### 138. No Bullsh*t Guide to Making Modern Websites
 - **URL**: [https://www.youtube.com/watch?v=WAV66F-Zbio](https://www.youtube.com/watch?v=WAV66F-Zbio)
 - **Channel**: Josh S
 - **Duration**: 1:50
@@ -6058,7 +6086,7 @@
   web development, modern web design, website tutorial, how to build a website, web design 2025, no bs coding, learn web dev, frontend tutorial, html css js, modern website tutorial, web dev guide, website design, responsive design, coding for beginners, build a website fast
   #coding #websitedevelopment #webdesign
 
-### 138. 4 projects that helped me escape web dev
+### 139. 4 projects that helped me escape web dev
 - **URL**: [https://www.youtube.com/watch?v=6CJiM3E2mAA](https://www.youtube.com/watch?v=6CJiM3E2mAA)
 - **Channel**: Alexa Fazio
 - **Duration**: 9:34
@@ -6089,7 +6117,7 @@
   - Discord Server: https://discord.com/invite/qpAxYaF
   - Instagram: https://www.instagram.com/robotic.nation/
 
-### 139. Complete Java, Spring, and Microservices course
+### 140. Complete Java, Spring, and Microservices course
 - **URL**: [https://www.youtube.com/watch?v=4XTsAAHW_Tc](https://www.youtube.com/watch?v=4XTsAAHW_Tc)
 - **Channel**: Telusko
 - **Duration**: 48:36:03
@@ -6164,7 +6192,7 @@
   Java Spring Boot Mongodb: https://www.youtube.com/watch?v=kYiLzIiHVY8&t=3556s&ab_channel=Telusko
   Microserivce: https://www.youtube.com/playlist?list=PLsyeobzWxl7rRyGcqgZ3MP5pWGPwUvprI
 
-### 140. VS Code Agent Mode Just Changed Everything
+### 141. VS Code Agent Mode Just Changed Everything
 - **URL**: [https://www.youtube.com/watch?v=dutyOc_cAEU](https://www.youtube.com/watch?v=dutyOc_cAEU)
 - **Channel**: Visual Studio Code
 - **Duration**: 16:18
@@ -6196,7 +6224,7 @@
   
   #vscode #ai #agents
 
-### 141. Git Pull vs Fetch: When To Use Each
+### 142. Git Pull vs Fetch: When To Use Each
 - **URL**: [https://www.youtube.com/watch?v=T13gDBXarj0](https://www.youtube.com/watch?v=T13gDBXarj0)
 - **Channel**: The Modern Coder
 - **Duration**: 7:13
@@ -6229,7 +6257,7 @@
   
   #git #learngit.io #learngit #mergeconflicts #gitfetch #gitpull #gitmerge #fetchvsmerge #github #gitmerge #gitrebase #stackoverflow #development #softwareengineering #programming #coding #versioncontrol #developer #technology #tutorial #stepbystepguide #gitrepository #vcs #programmingtips #codersofinstagram #codingcommunity #learnprogramming #softwaredevelopment #codingtutorial #gitexplained
 
-### 142. The unfair way I got good at Leetcode
+### 143. The unfair way I got good at Leetcode
 - **URL**: [https://www.youtube.com/watch?v=GPIuPRqDGG8](https://www.youtube.com/watch?v=GPIuPRqDGG8)
 - **Channel**: Dave Burji
 - **Duration**: 6:47
@@ -6254,7 +6282,7 @@
   1:47 Practice Interview Style
   3:07 Quality & Quantity
 
-### 143. Git Tutorial for Beginners: Learn Git in 1 Hour
+### 144. Git Tutorial for Beginners: Learn Git in 1 Hour
 - **URL**: [https://www.youtube.com/watch?v=8JJ101D3knE](https://www.youtube.com/watch?v=8JJ101D3knE)
 - **Channel**: Programming with Mosh
 - **Duration**: 1:09:13
@@ -6313,7 +6341,7 @@
   
   #git #devops #coding #softwaredevelopment
 
-### 144. What is Spring-Boot Framework? (explained from scratch)
+### 145. What is Spring-Boot Framework? (explained from scratch)
 - **URL**: [https://www.youtube.com/watch?v=LSEYdU8Dp9Y](https://www.youtube.com/watch?v=LSEYdU8Dp9Y)
 - **Channel**: Visual Computer Science
 - **Duration**: 4:46
@@ -6335,7 +6363,7 @@
   
   Thank you!
 
-### 145. Complete Java Full Stack: AWS, Spring Boot, Microservices
+### 146. Complete Java Full Stack: AWS, Spring Boot, Microservices
 - **URL**: [https://www.youtube.com/watch?v=fmX84zu-5gs](https://www.youtube.com/watch?v=fmX84zu-5gs)
 - **Channel**: Lovepreet Singh
 - **Duration**: 11:17:17
@@ -6436,7 +6464,7 @@
   
   #java #microservices #projects
 
-### 146. SQL - Complete Course in 3 Hours | SQL One Shot using MySQL
+### 147. SQL - Complete Course in 3 Hours | SQL One Shot using MySQL
 - **URL**: [https://www.youtube.com/watch?v=hlGoQC332VM](https://www.youtube.com/watch?v=hlGoQC332VM)
 - **Channel**: Apna College
 - **Duration**: 3:16:14
@@ -6494,7 +6522,7 @@
   02:53:54  SQL Sub Queries
   03:11:26  MySQL Views
 
-### 147. SQL Full Course for free 🐬
+### 148. SQL Full Course for free 🐬
 - **URL**: [https://www.youtube.com/watch?v=5OdVJbNCSso](https://www.youtube.com/watch?v=5OdVJbNCSso)
 - **Channel**: Bro Code
 - **Duration**: 3:00:00
@@ -6546,7 +6574,7 @@
   
   This video is the intellectual property of Bro Code. All rights reserved. No part of this video may be reproduced, distributed, or transmitted in any form or by any means, including but not limited to recording, uploading, or other electronic or mechanical methods, without my written permission, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law.
 
-### 148. SQL Tutorial - Full Database Course for Beginners
+### 149. SQL Tutorial - Full Database Course for Beginners
 - **URL**: [https://www.youtube.com/watch?v=HXV3zeQKqGY](https://www.youtube.com/watch?v=HXV3zeQKqGY)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 4:20:39
@@ -6603,7 +6631,7 @@
   
   Read hundreds of articles on programming: https://medium.freecodecamp.org
 
-### 149. Are your PAN Cards useless now? #news #shorts
+### 150. Are your PAN Cards useless now? #news #shorts
 - **URL**: [https://www.youtube.com/watch?v=6gbGiWoPzpU](https://www.youtube.com/watch?v=6gbGiWoPzpU)
 - **Channel**: Aevy TV
 - **Duration**: 0:53
@@ -6616,7 +6644,7 @@
   https://www.instagram.com/aevyvideoschool/
   https://www.instagram.com/achinamayya/
 
-### 150. Configure your Git
+### 151. Configure your Git
 - **URL**: [https://www.youtube.com/watch?v=G3NJzFX6XhY](https://www.youtube.com/watch?v=G3NJzFX6XhY)
 - **Channel**: codingjerk
 - **Duration**: 14:03
@@ -6652,7 +6680,7 @@
   13:29 - GPG Signing
   13:50 - Outro
 
-### 151. How 10X Engineers Use Git
+### 152. How 10X Engineers Use Git
 - **URL**: [https://www.youtube.com/watch?v=NcQB3ZxOwQw](https://www.youtube.com/watch?v=NcQB3ZxOwQw)
 - **Channel**: The Coding Gopher
 - **Duration**: 8:44
@@ -6665,7 +6693,7 @@
   ☕ Buy Me a Coffee: http://ko-fi.com/thecodinggopher
   👨‍💻 Get 40% OFF CodeCrafters (High-quality programming courses): https://app.codecrafters.io/join?via=the-coding-gopher
 
-### 152. 8 Design Patterns EVERY Developer Should Know
+### 153. 8 Design Patterns EVERY Developer Should Know
 - **URL**: [https://www.youtube.com/watch?v=tAuRQs_d9F8](https://www.youtube.com/watch?v=tAuRQs_d9F8)
 - **Channel**: NeetCode
 - **Duration**: 9:47
@@ -6702,7 +6730,7 @@
   
   #design #patterns #python
 
-### 153. Simple Made Easy - Prime Reacts
+### 154. Simple Made Easy - Prime Reacts
 - **URL**: [https://www.youtube.com/watch?v=8eXiWkPSb50](https://www.youtube.com/watch?v=8eXiWkPSb50)
 - **Channel**: The PrimeTime
 - **Duration**: 1:57:01
@@ -6727,7 +6755,7 @@
   
   Kinesis Advantage 360: https://bit.ly/Prime-Kinesis
 
-### 154. You're Using Google WRONG - Do This Instead
+### 155. You're Using Google WRONG - Do This Instead
 - **URL**: [https://www.youtube.com/watch?v=M3bduu2GGVU](https://www.youtube.com/watch?v=M3bduu2GGVU)
 - **Channel**: ThioJoe
 - **Duration**: 13:17
@@ -6769,7 +6797,7 @@
   ⇨ http://Facebook.com/ThioJoeTV
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 155. Claude's Model Context Protocol is here... Let's test it
+### 156. Claude's Model Context Protocol is here... Let's test it
 - **URL**: [https://www.youtube.com/watch?v=HyzlYwjoXOQ](https://www.youtube.com/watch?v=HyzlYwjoXOQ)
 - **Channel**: Fireship
 - **Duration**: 8:08
@@ -6810,7 +6838,7 @@
   - Basic MCP tutorial in TypeScript
   - How to build your own AI agent from scratch
 
-### 156. you will never ask about pointers again after watching this video
+### 157. you will never ask about pointers again after watching this video
 - **URL**: [https://www.youtube.com/watch?v=2ybLD6_2gKM](https://www.youtube.com/watch?v=2ybLD6_2gKM)
 - **Channel**: Low Level
 - **Duration**: 8:03
@@ -6838,7 +6866,7 @@
   Why Do Header Files Exist? https://youtu.be/tOQZlD-0Scc
   How Does Return Work?  https://youtu.be/e46wHUjNDjE
 
-### 157. “Mutual Funds” ka Asal Matlab #Ep1
+### 158. “Mutual Funds” ka Asal Matlab #Ep1
 - **URL**: [https://www.youtube.com/watch?v=caxkThfU09c](https://www.youtube.com/watch?v=caxkThfU09c)
 - **Channel**: Labour Law Advisor
 - **Duration**: 1:00
@@ -6871,7 +6899,7 @@
   
   There are several kinds of MFs, two broad categories are Equity and Debt. In equity we have large cap, mid cap, small cap, large and mic cap, multicap, flexi cap, focused, index, etc. And in debt we have liquid funds, ultra short term funds, short term, gilt funds, banking and psu funds etc. We even have Mutual funds for gold and real estate. Coming to IDCW which is income distribution cum capital withdrawal plan, this kind of periodically gives you an income from your own money and reduces your ability to compound your wealth. IDCW plans are best suited for people who are looking to generate regular income from their investment however, this kind of income is treated as dividend income and is taxed just like dividend (as per tax slab), that means it'll hurt those who are in highest tax slab. A better solution is SWP, systematic withdrawal plan: it means you can set up a periodic withdrawal from your growth MF and that withdrawal will be treated capital gain and will be taxed lower.
 
-### 158. Cheaters are breaking the technical interview... how?
+### 159. Cheaters are breaking the technical interview... how?
 - **URL**: [https://www.youtube.com/watch?v=Lf883rNZjSE](https://www.youtube.com/watch?v=Lf883rNZjSE)
 - **Channel**: Fireship
 - **Duration**: 6:18
@@ -6916,7 +6944,7 @@
   - How to pass software technical interview
   - What happens if you cheat on technical interview?
 
-### 159. How to Use Deepseek R1 AI for Free (Local & Online) [Step by Step]
+### 160. How to Use Deepseek R1 AI for Free (Local & Online) [Step by Step]
 - **URL**: [https://www.youtube.com/watch?v=5vVWWnhE530](https://www.youtube.com/watch?v=5vVWWnhE530)
 - **Channel**: WebStylePress
 - **Duration**: 5:21
@@ -6948,7 +6976,7 @@
   ⚡Website: https://www.webstylepress.com
   #deepseek #deepseekai #deepseekr1 #WebStylePress #llm #ai
 
-### 160. Dynamic Programming isn't too hard. You just don't know what it is.
+### 161. Dynamic Programming isn't too hard. You just don't know what it is.
 - **URL**: [https://www.youtube.com/watch?v=gK8KmTDtX8E](https://www.youtube.com/watch?v=gK8KmTDtX8E)
 - **Channel**: DecodingIntuition
 - **Duration**: 22:31
@@ -6959,7 +6987,7 @@
 - **Description**:
   #dynamicprogramming #leetcode
 
-### 161. How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)
+### 162. How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)
 - **URL**: [https://www.youtube.com/watch?v=QAb3ATOpBpE](https://www.youtube.com/watch?v=QAb3ATOpBpE)
 - **Channel**: Mr Chops
 - **Duration**: 4:16
@@ -7013,7 +7041,7 @@
   📷 Instagram 📷:
   https://www.instagram.com/edi.liang/
 
-### 162. How To Study Programming The Lazy Way
+### 163. How To Study Programming The Lazy Way
 - **URL**: [https://www.youtube.com/watch?v=pXHnLbyDKNQ](https://www.youtube.com/watch?v=pXHnLbyDKNQ)
 - **Channel**: The Coding Sloth
 - **Duration**: 11:15
@@ -7046,7 +7074,7 @@
   
   (some of these links are affiliates, so I'll earn some money which supports the channel!)
 
-### 163. How to Use NotebookLM (Google's AI "Tool for Understanding")
+### 164. How to Use NotebookLM (Google's AI "Tool for Understanding")
 - **URL**: [https://www.youtube.com/watch?v=iWPjBwXy_Io](https://www.youtube.com/watch?v=iWPjBwXy_Io)
 - **Channel**: Tiago Forte
 - **Duration**: 25:50
@@ -7105,7 +7133,7 @@
   🟦 Facebook: https://www.facebook.com/fortelabs
   🤳Instagram: https://www.instagram.com/fortelabsco/
 
-### 164. New AI Tool Will Freak You Out - NotebookLM from Google
+### 165. New AI Tool Will Freak You Out - NotebookLM from Google
 - **URL**: [https://www.youtube.com/watch?v=DVacXxHvsQo](https://www.youtube.com/watch?v=DVacXxHvsQo)
 - **Channel**: Roger Dooley
 - **Duration**: 4:54
@@ -7147,7 +7175,7 @@
   [03:41] Practical Uses for NotebookLM
   [04:28] Closing
 
-### 165. Wake up babe, a dangerous new open-source AI model is here
+### 166. Wake up babe, a dangerous new open-source AI model is here
 - **URL**: [https://www.youtube.com/watch?v=QYVucud3ptc](https://www.youtube.com/watch?v=QYVucud3ptc)
 - **Channel**: Fireship
 - **Duration**: 4:45
@@ -7192,7 +7220,7 @@
   - Flux.1 Python tutorial
   - How to turn AI images in to video
 
-### 166. The most compelling browser I've used since Arc
+### 167. The most compelling browser I've used since Arc
 - **URL**: [https://www.youtube.com/watch?v=OqyGgwKlZ9M](https://www.youtube.com/watch?v=OqyGgwKlZ9M)
 - **Channel**: A Better Computer
 - **Duration**: 11:00
@@ -7226,7 +7254,7 @@
   
   I use ls.graphics to make all my device mock ups. Check them out here https://ls.graphics/?via=matt
 
-### 167. CSS Only Glass Card For Website | Html CSS Beginners
+### 168. CSS Only Glass Card For Website | Html CSS Beginners
 - **URL**: [https://www.youtube.com/watch?v=SfIWOCsNIwk](https://www.youtube.com/watch?v=SfIWOCsNIwk)
 - **Channel**: Online Tutorials
 - **Duration**: 8:01
@@ -7262,7 +7290,7 @@
   ------------------
   Disclaimer video is for educational purpose only. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for "fair use" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use
 
-### 168. Making Background Blob Animation in Just 1.5KB
+### 169. Making Background Blob Animation in Just 1.5KB
 - **URL**: [https://www.youtube.com/watch?v=0yp9-_NKPC0](https://www.youtube.com/watch?v=0yp9-_NKPC0)
 - **Channel**: Ksenia Kondrashova
 - **Duration**: 1:33
@@ -7281,7 +7309,7 @@
   
   #svg #css #minimal #frontend
 
-### 169. Animated Gradient Background with Pure CSS
+### 170. Animated Gradient Background with Pure CSS
 - **URL**: [https://www.youtube.com/watch?v=DuQwzF6NPp8](https://www.youtube.com/watch?v=DuQwzF6NPp8)
 - **Channel**: Hemant Dutta
 - **Duration**: 4:45
@@ -7318,7 +7346,7 @@
   
   Don't forget to like, comment, and subscribe for more quick and easy web development tutorials. Hit the notification bell so you never miss an update!
 
-### 170. How to level up your GitHub profile README (Basic to Pro!)
+### 171. How to level up your GitHub profile README (Basic to Pro!)
 - **URL**: [https://www.youtube.com/watch?v=DWFs6aqknqw](https://www.youtube.com/watch?v=DWFs6aqknqw)
 - **Channel**: Magdeline Huang
 - **Duration**: 14:14
@@ -7395,7 +7423,7 @@
   - This video is sponsored by Brilliant. Thank you for supporting my channel!
   - Some of the links above are affiliate links, meaning if you choose to make a purchase after clicking a link, I may receive a commission at no additional cost to you. Thank you for your support!
 
-### 171. Master Responsive CSS Media Queries in easy way
+### 172. Master Responsive CSS Media Queries in easy way
 - **URL**: [https://www.youtube.com/watch?v=n9yI6fjkrfE](https://www.youtube.com/watch?v=n9yI6fjkrfE)
 - **Channel**: Nova Designs
 - **Duration**: 4:18
@@ -7437,7 +7465,7 @@
   
   #css #css3 #mediaquery #mediaqueries #responsive #responsivewebsite #responsivelandingpages #responsiveness  #course #tutorial #webdev #webdevelopment
 
-### 172. Animated Day Night Toggle Switch | Pure CSS Only!
+### 173. Animated Day Night Toggle Switch | Pure CSS Only!
 - **URL**: [https://www.youtube.com/watch?v=Zruq1hqrkvg](https://www.youtube.com/watch?v=Zruq1hqrkvg)
 - **Channel**: Snippets Code
 - **Duration**: 10:42
@@ -7476,7 +7504,7 @@
   #purecss 
   #snippetscode
 
-### 173. Change Cursor on Hover using CSS & Vanilla Javascript | Mouse Cursor Effects
+### 174. Change Cursor on Hover using CSS & Vanilla Javascript | Mouse Cursor Effects
 - **URL**: [https://www.youtube.com/watch?v=nMGVwP3ww2M](https://www.youtube.com/watch?v=nMGVwP3ww2M)
 - **Channel**: Online Tutorials
 - **Duration**: 3:34
@@ -7517,7 +7545,7 @@
   ------------------
   Disclaimer video is for educational purpose only. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for "fair use" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use
 
-### 174. Create a Stacked Nav Menu using HTML CSS JS
+### 175. Create a Stacked Nav Menu using HTML CSS JS
 - **URL**: [https://www.youtube.com/watch?v=Edommembuvw](https://www.youtube.com/watch?v=Edommembuvw)
 - **Channel**: Snippets Code
 - **Duration**: 15:12
@@ -7530,7 +7558,7 @@
   
   Link to code: https://github.com/SnippetsDevelop/snippetsdevelop.github.io/blob/master/codes/Stacked-Menu.html
 
-### 175. Learn CSS Animations In 20 Minutes - For Beginners
+### 176. Learn CSS Animations In 20 Minutes - For Beginners
 - **URL**: [https://www.youtube.com/watch?v=SgmNxE9lWcY](https://www.youtube.com/watch?v=SgmNxE9lWcY)
 - **Channel**: Slaying The Dragon
 - **Duration**: 21:22
@@ -7552,7 +7580,7 @@
   
   Animations however, provide keyframes for more control over the animation and allows us to create complex animations on a frame by frame basis. Use animations when you want to create complex animations that just work without having to wait for properties that change interactively.
 
-### 176. Learn CSS Flexbox in 20 Minutes (Course)
+### 177. Learn CSS Flexbox in 20 Minutes (Course)
 - **URL**: [https://www.youtube.com/watch?v=wsTv9y931o8](https://www.youtube.com/watch?v=wsTv9y931o8)
 - **Channel**: Coding2GO
 - **Duration**: 20:37
@@ -7598,7 +7626,7 @@
   Music provided by https://Slip.stream 
   Free Download/Stream: https://get.slip.stream/xPJ3rV
 
-### 177. Learn CSS Positioning Quickly With A Real World Example
+### 178. Learn CSS Positioning Quickly With A Real World Example
 - **URL**: [https://www.youtube.com/watch?v=MxEtxo_AaZ4](https://www.youtube.com/watch?v=MxEtxo_AaZ4)
 - **Channel**: Slaying The Dragon
 - **Duration**: 8:32
@@ -7613,7 +7641,7 @@
   4:31 Static & Relative
   5:57 Fixed & Sticky
 
-### 178. Learn CSS Position In 9 Minutes
+### 179. Learn CSS Position In 9 Minutes
 - **URL**: [https://www.youtube.com/watch?v=jx5jmI0UlXU](https://www.youtube.com/watch?v=jx5jmI0UlXU)
 - **Channel**: Web Dev Simplified
 - **Duration**: 9:26
@@ -7657,7 +7685,7 @@
   
   #CSSPosition #CSS #WebDevelopment
 
-### 179. CSS Tutorial: Position absolute, relative, fixed and sticky in CSS | Web Development Tutorials #25
+### 180. CSS Tutorial: Position absolute, relative, fixed and sticky in CSS | Web Development Tutorials #25
 - **URL**: [https://www.youtube.com/watch?v=MwGHiVl-gqk](https://www.youtube.com/watch?v=MwGHiVl-gqk)
 - **Channel**: CodeWithHarry
 - **Duration**: 14:42
@@ -7709,7 +7737,7 @@
   ►Personal Facebook A/c - https://www.facebook.com/geekyharis
   Twitter - https://twitter.com/Haris_Is_Here
 
-### 180. How to make your VSCode 𝘴𝘮𝘰𝘰𝘵𝘩
+### 181. How to make your VSCode 𝘴𝘮𝘰𝘰𝘵𝘩
 - **URL**: [https://www.youtube.com/watch?v=PWCkrHHyvjE](https://www.youtube.com/watch?v=PWCkrHHyvjE)
 - **Channel**: Niconiconii
 - **Duration**: 0:49
@@ -7725,7 +7753,7 @@
   
   #lifehacks #vscode #tutorials #coding #satisfying #short #shorts #tipsandtricks
 
-### 181. The Best VSCode Extensions 2025
+### 182. The Best VSCode Extensions 2025
 - **URL**: [https://www.youtube.com/watch?v=YjhkcvS1xKU](https://www.youtube.com/watch?v=YjhkcvS1xKU)
 - **Channel**: Coding With Adam
 - **Duration**: 9:29
@@ -7827,7 +7855,7 @@
   VSCode Pets adds cute pixelated pets to VSCode. Each pet has a different animation that can amuse you while you code. You can even toss a ball for them to chase. 
   https://marketplace.visualstudio.com/items?itemName=tonybaloney.vscode-pets
 
-### 182. VS Code tips — Fast scroll
+### 183. VS Code tips — Fast scroll
 - **URL**: [https://www.youtube.com/watch?v=iZP1cfAI_rY](https://www.youtube.com/watch?v=iZP1cfAI_rY)
 - **Channel**: Code 2020
 - **Duration**: 0:49
@@ -7842,7 +7870,7 @@
   
   Use the `editor.fastScrollSensitivity` setting to change how much faster fast scrolling is!
 
-### 183. VS Code | My Setup #9 - Animated interface (VSCode animations extension)
+### 184. VS Code | My Setup #9 - Animated interface (VSCode animations extension)
 - **URL**: [https://www.youtube.com/watch?v=Cd6NcXY4Exg](https://www.youtube.com/watch?v=Cd6NcXY4Exg)
 - **Channel**: Igor Babko
 - **Duration**: 7:32
@@ -7872,7 +7900,7 @@
   
   #vscode #visualstudiocode #codeeditor
 
-### 184. How To Setup Prettier
+### 185. How To Setup Prettier
 - **URL**: [https://www.youtube.com/watch?v=DqfQ4DPnRqI](https://www.youtube.com/watch?v=DqfQ4DPnRqI)
 - **Channel**: Web Dev Simplified
 - **Duration**: 12:11
@@ -7908,7 +7936,7 @@
   
   #Prettier #WDS #JavaScript
 
-### 185. How to add words or names to the custom dictionary in Microsoft Word
+### 186. How to add words or names to the custom dictionary in Microsoft Word
 - **URL**: [https://www.youtube.com/watch?v=4B9OrUPJroU](https://www.youtube.com/watch?v=4B9OrUPJroU)
 - **Channel**: Andy Todd
 - **Duration**: 3:30
@@ -7956,7 +7984,7 @@
   👨‍💻 MICROSOFT POWERPOINT TUTORIALS: http://y2u.be/Aef6XzLSjgc
   📄 MICROSOFT WORD TUTORIALS: http://y2u.be/sAbilsNFpc0
 
-### 186. addEventListener() - Beau teaches JavaScript
+### 187. addEventListener() - Beau teaches JavaScript
 - **URL**: [https://www.youtube.com/watch?v=F3odgpghXzY](https://www.youtube.com/watch?v=F3odgpghXzY)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 5:32
@@ -7988,7 +8016,7 @@
   
   ❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp
 
-### 187. Learn JavaScript Event Listeners In 18 Minutes
+### 188. Learn JavaScript Event Listeners In 18 Minutes
 - **URL**: [https://www.youtube.com/watch?v=XF1_MlZ5l6M](https://www.youtube.com/watch?v=XF1_MlZ5l6M)
 - **Channel**: Web Dev Simplified
 - **Duration**: 18:03
@@ -8044,7 +8072,7 @@
   
   #EventListener #WDS #JavaScript
 
-### 188. Master VS Code's keyboard shortcuts in 13 minutes
+### 189. Master VS Code's keyboard shortcuts in 13 minutes
 - **URL**: [https://www.youtube.com/watch?v=nWIRJBCjls8](https://www.youtube.com/watch?v=nWIRJBCjls8)
 - **Channel**: Visual Studio Code
 - **Duration**: 12:50
@@ -8071,7 +8099,7 @@
   
   #ai  #vscode #keyboard
 
-### 189. Stunning CSS Glassmorphism Card with Animation
+### 190. Stunning CSS Glassmorphism Card with Animation
 - **URL**: [https://www.youtube.com/watch?v=rZ6q8N9xkPo](https://www.youtube.com/watch?v=rZ6q8N9xkPo)
 - **Channel**: Clueless Expert
 - **Duration**: 6:26
@@ -8088,7 +8116,7 @@
   
   #css #html #card
 
-### 190. Learn CSS Border Animations in 6 Minutes
+### 191. Learn CSS Border Animations in 6 Minutes
 - **URL**: [https://www.youtube.com/watch?v=ezP4kbOvs_E](https://www.youtube.com/watch?v=ezP4kbOvs_E)
 - **Channel**: Coding2GO
 - **Duration**: 5:57
@@ -8146,7 +8174,7 @@
   Like & Subscribe for more 😉
   Check out our website: https://www.coding2go.com
 
-### 191. GLASS Effect With CSS
+### 192. GLASS Effect With CSS
 - **URL**: [https://www.youtube.com/watch?v=3HRvb2tLqF4](https://www.youtube.com/watch?v=3HRvb2tLqF4)
 - **Channel**: Clueless Expert
 - **Duration**: 1:30
@@ -8171,7 +8199,7 @@
       box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
   }
 
-### 192. I tried Blurring things in Quirky ways
+### 193. I tried Blurring things in Quirky ways
 - **URL**: [https://www.youtube.com/watch?v=--4n9c4-h1Y](https://www.youtube.com/watch?v=--4n9c4-h1Y)
 - **Channel**: Juxtopposed
 - **Duration**: 9:23
@@ -8222,7 +8250,7 @@
   
   (if you need any of these products and want to support the channel, you can use my affiliate links above. I may earn a commission at no extra cost to you. win-win!)
 
-### 193. I tried designing and coding grainy textures for a week
+### 194. I tried designing and coding grainy textures for a week
 - **URL**: [https://www.youtube.com/watch?v=_ZFghigBmqo](https://www.youtube.com/watch?v=_ZFghigBmqo)
 - **Channel**: Juxtopposed
 - **Duration**: 5:52
@@ -8275,7 +8303,7 @@
   
   #grainytexture #codepen #figma #tutorial #designandcode #weeklyadventures  #textures
 
-### 194. CSS Morphing Gradients Animated Background
+### 195. CSS Morphing Gradients Animated Background
 - **URL**: [https://www.youtube.com/watch?v=Ml-B-W91gtw](https://www.youtube.com/watch?v=Ml-B-W91gtw)
 - **Channel**: WeCoded
 - **Duration**: 14:44
@@ -8288,7 +8316,7 @@
   Source code: https://github.com/baunov/gradients-bg
   Font used: https://fonts.google.com/specimen/Dongle
 
-### 195. How To Make GRAINY GRADIENTS In CSS ( + Interactive Bonus)
+### 196. How To Make GRAINY GRADIENTS In CSS ( + Interactive Bonus)
 - **URL**: [https://www.youtube.com/watch?v=SfH3hPq6bl4](https://www.youtube.com/watch?v=SfH3hPq6bl4)
 - **Channel**: Sam Osborne
 - **Duration**: 10:01
@@ -8318,7 +8346,7 @@
   
   #developer #sideproject #javascript #dev #opensource #react #html #css #js
 
-### 196. Typewriter Animation in CSS
+### 197. Typewriter Animation in CSS
 - **URL**: [https://www.youtube.com/watch?v=yefgBA1CecI](https://www.youtube.com/watch?v=yefgBA1CecI)
 - **Channel**: Clueless Expert
 - **Duration**: 1:05
@@ -8336,7 +8364,7 @@
   
   #css #html #typewriter
 
-### 197. Glowing Corner Hover Effects | CSS & Javascript
+### 198. Glowing Corner Hover Effects | CSS & Javascript
 - **URL**: [https://www.youtube.com/watch?v=CJ26NLtdzPA](https://www.youtube.com/watch?v=CJ26NLtdzPA)
 - **Channel**: Online Tutorials
 - **Duration**: 8:03
@@ -8378,7 +8406,7 @@
   ------------------
   Disclaimer video is for educational purpose only. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for "fair use" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use
 
-### 198. Learn DOM Manipulation In 18 Minutes
+### 199. Learn DOM Manipulation In 18 Minutes
 - **URL**: [https://www.youtube.com/watch?v=y17RuWkWdn8](https://www.youtube.com/watch?v=y17RuWkWdn8)
 - **Channel**: Web Dev Simplified
 - **Duration**: 18:37
@@ -8438,7 +8466,7 @@
   
   #DOMManipulation #WDS #JavaScript
 
-### 199. How to FETCH data from an API using JavaScript ↩️
+### 200. How to FETCH data from an API using JavaScript ↩️
 - **URL**: [https://www.youtube.com/watch?v=37vxWr0WgQk](https://www.youtube.com/watch?v=37vxWr0WgQk)
 - **Channel**: Bro Code
 - **Duration**: 14:17
@@ -8483,7 +8511,7 @@
       }
   }
 
-### 200. Asynchronous Javascript Tutorial - Promises and Async Await Explained
+### 201. Asynchronous Javascript Tutorial - Promises and Async Await Explained
 - **URL**: [https://www.youtube.com/watch?v=PgZ9npYJZzU](https://www.youtube.com/watch?v=PgZ9npYJZzU)
 - **Channel**: PedroTech
 - **Duration**: 23:04
@@ -8518,7 +8546,7 @@
   01:26 | Promises
   17:00 | Async Await
 
-### 201. Learn Event Delegation In 10 Minutes
+### 202. Learn Event Delegation In 10 Minutes
 - **URL**: [https://www.youtube.com/watch?v=cOoP8-NPLSo](https://www.youtube.com/watch?v=cOoP8-NPLSo)
 - **Channel**: Web Dev Simplified
 - **Duration**: 9:57
@@ -8559,7 +8587,7 @@
   
   #EventDelegation #WDS #JavaScript
 
-### 202. How to Get a Verified Email Badge (Extremely Rare)
+### 203. How to Get a Verified Email Badge (Extremely Rare)
 - **URL**: [https://www.youtube.com/watch?v=3ne0d37cZyc](https://www.youtube.com/watch?v=3ne0d37cZyc)
 - **Channel**: ThioJoe
 - **Duration**: 26:24
@@ -8599,7 +8627,7 @@
   My Gear & Equipment ⇨ https://kit.co/ThioJoe
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 203. Learn Flexbox CSS in 8 minutes
+### 204. Learn Flexbox CSS in 8 minutes
 - **URL**: [https://www.youtube.com/watch?v=phWxA89Dy94](https://www.youtube.com/watch?v=phWxA89Dy94)
 - **Channel**: Slaying The Dragon
 - **Duration**: 8:16
@@ -8628,7 +8656,7 @@
   6:43 align-self
   7:17 order
 
-### 204. CSS Animation in 100 Seconds
+### 205. CSS Animation in 100 Seconds
 - **URL**: [https://www.youtube.com/watch?v=HZHHBwzmJLk](https://www.youtube.com/watch?v=HZHHBwzmJLk)
 - **Channel**: Fireship
 - **Duration**: 2:05
@@ -8656,7 +8684,7 @@
   - vscode-icons
   - Fira Code Font
 
-### 205. Master React JS in easy way
+### 206. Master React JS in easy way
 - **URL**: [https://www.youtube.com/watch?v=E8lXC2mR6-k](https://www.youtube.com/watch?v=E8lXC2mR6-k)
 - **Channel**: Nova Designs
 - **Duration**: 12:18
@@ -8720,7 +8748,7 @@
   
   #react #reacttutorial #reactvideos #reactdevelopment #reactdeveloper #reactjs  #js #javascript #course #tutorial #webdev #webdevelopment
 
-### 206. These CSS PRO Tips & Tricks Will Blow Your Mind!
+### 207. These CSS PRO Tips & Tricks Will Blow Your Mind!
 - **URL**: [https://www.youtube.com/watch?v=PL3Odw-k8W4](https://www.youtube.com/watch?v=PL3Odw-k8W4)
 - **Channel**: Coding2GO
 - **Duration**: 8:48
@@ -8797,7 +8825,7 @@
   
   I hope you learned something new ;)
 
-### 207. world's shortest Figma course
+### 208. world's shortest Figma course
 - **URL**: [https://www.youtube.com/watch?v=1pW_sk-2y40](https://www.youtube.com/watch?v=1pW_sk-2y40)
 - **Channel**: Juxtopposed
 - **Duration**: 6:54
@@ -8852,7 +8880,7 @@
   
   #figma #figmatutorial #uiuxdesign #webdesign
 
-### 208. The only tags you need when first learning HTML
+### 209. The only tags you need when first learning HTML
 - **URL**: [https://www.youtube.com/watch?v=K_EVuLegRZ0](https://www.youtube.com/watch?v=K_EVuLegRZ0)
 - **Channel**: Kevin Powell
 - **Duration**: 17:07
@@ -8936,7 +8964,7 @@
   
   And whatever you do, don't forget to keep on making your corner of the internet just a little bit more awesome!
 
-### 209. Figma UI Design Tutorial: Get Started in Just 24 Minutes!
+### 210. Figma UI Design Tutorial: Get Started in Just 24 Minutes!
 - **URL**: [https://www.youtube.com/watch?v=FTFaQWZBqQ8](https://www.youtube.com/watch?v=FTFaQWZBqQ8)
 - **Channel**: AJ&Smart
 - **Duration**: 24:23
@@ -9008,7 +9036,7 @@
   Figma UI Design Tutorial: Get Started in Just 24 Minutes! (2021)
   https://youtu.be/FTFaQWZBqQ8
 
-### 210. Figma tutorial for Beginners: Complete Website from Start to Finish
+### 211. Figma tutorial for Beginners: Complete Website from Start to Finish
 - **URL**: [https://www.youtube.com/watch?v=HZuk6Wkx_Eg](https://www.youtube.com/watch?v=HZuk6Wkx_Eg)
 - **Channel**: Flux Academy
 - **Duration**: 43:21
@@ -9053,7 +9081,7 @@
   
   #Figma #WebDesign #FluxAcademy
 
-### 211. 10 CSS Pro Tips - Code this, NOT that!
+### 212. 10 CSS Pro Tips - Code this, NOT that!
 - **URL**: [https://www.youtube.com/watch?v=Qhaz36TZG5Y](https://www.youtube.com/watch?v=Qhaz36TZG5Y)
 - **Channel**: Fireship
 - **Duration**: 9:39
@@ -9097,7 +9125,7 @@
   - vscode-icons
   - Fira Code Font
 
-### 212. Beginner’s guide to styling text with CSS
+### 213. Beginner’s guide to styling text with CSS
 - **URL**: [https://www.youtube.com/watch?v=Y5TYDo9Qcv4](https://www.youtube.com/watch?v=Y5TYDo9Qcv4)
 - **Channel**: Kevin Powell
 - **Duration**: 26:34
@@ -9171,7 +9199,7 @@
   
   And whatever you do, don't forget to keep on making your corner of the internet just a little bit more awesome!
 
-### 213. Install (NVM) Node Version Manager Mac
+### 214. Install (NVM) Node Version Manager Mac
 - **URL**: [https://www.youtube.com/watch?v=BhLFxy6Jz8c](https://www.youtube.com/watch?v=BhLFxy6Jz8c)
 - **Channel**: Seeker Labs
 - **Duration**: 7:35
@@ -9188,7 +9216,7 @@
   
   We also want to have xcode command line tools installed, so if those aren't on your Mac already, then head to the website that is shown in the video to get xcode command line tools so the NVM install will work.
 
-### 214. Minimal portfolio examples for developers who suck at design
+### 215. Minimal portfolio examples for developers who suck at design
 - **URL**: [https://www.youtube.com/watch?v=TIaH7sqnbyA](https://www.youtube.com/watch?v=TIaH7sqnbyA)
 - **Channel**: Scrimba
 - **Duration**: 10:22
@@ -9252,7 +9280,7 @@
   T6BARTMUVJIQZHAM
   7LXNL40MMUKCQORW
 
-### 215. Twitch has Created the Ultimate CSS Hover Effect
+### 216. Twitch has Created the Ultimate CSS Hover Effect
 - **URL**: [https://www.youtube.com/watch?v=joDhIH6Xumw](https://www.youtube.com/watch?v=joDhIH6Xumw)
 - **Channel**: Hyperplexed
 - **Duration**: 3:30
@@ -9275,7 +9303,7 @@
   
   Galaxy - StreamBeats - Lofi - Harris Heller
 
-### 216. Coding A Chrome Extension in JavaScript Tutorial
+### 217. Coding A Chrome Extension in JavaScript Tutorial
 - **URL**: [https://www.youtube.com/watch?v=zHIryKuhYA4](https://www.youtube.com/watch?v=zHIryKuhYA4)
 - **Channel**: PedroTech
 - **Duration**: 23:03
@@ -9321,7 +9349,7 @@
   - NodeJS Tutorial
   - API Tutorial
 
-### 217. JavaScript Course for Beginners
+### 218. JavaScript Course for Beginners
 - **URL**: [https://www.youtube.com/watch?v=Zi-Q0t4gMC8](https://www.youtube.com/watch?v=Zi-Q0t4gMC8)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 3:35:38
@@ -9449,7 +9477,7 @@
   
   Read hundreds of articles on programming: https://freecodecamp.org/news
 
-### 218. Node.js Ultimate Beginner’s Guide in 7 Easy Steps
+### 219. Node.js Ultimate Beginner’s Guide in 7 Easy Steps
 - **URL**: [https://www.youtube.com/watch?v=ENrzD9HAZK4](https://www.youtube.com/watch?v=ENrzD9HAZK4)
 - **Channel**: Fireship
 - **Duration**: 16:20
@@ -9487,7 +9515,7 @@
   - vscode-icons
   - Fira Code Font
 
-### 219. 100+ JavaScript Concepts you Need to Know
+### 220. 100+ JavaScript Concepts you Need to Know
 - **URL**: [https://www.youtube.com/watch?v=lkIFF4maKMU](https://www.youtube.com/watch?v=lkIFF4maKMU)
 - **Channel**: Fireship
 - **Duration**: 12:24
@@ -9538,7 +9566,7 @@
   - Non-blocking event loop
   - Node.js
 
-### 220. Every React Concept Explained in 12 Minutes
+### 221. Every React Concept Explained in 12 Minutes
 - **URL**: [https://www.youtube.com/watch?v=wIyHSOugGGw](https://www.youtube.com/watch?v=wIyHSOugGGw)
 - **Channel**: Code Bootcamp
 - **Duration**: 11:53
@@ -9574,7 +9602,7 @@
   11:06 - Error Boundaries
   11:35 - Learn More
 
-### 221. How I'd Learn Full-Stack Web Development (If I Could Start Over)
+### 222. How I'd Learn Full-Stack Web Development (If I Could Start Over)
 - **URL**: [https://www.youtube.com/watch?v=dPMk6_HTBq8](https://www.youtube.com/watch?v=dPMk6_HTBq8)
 - **Channel**: Conner Ardman
 - **Duration**: 10:28
@@ -9601,7 +9629,7 @@
   
   Business/brands 👉 youtube@connerardman.com
 
-### 222. Do You Know Enough JavaScript To Learn React
+### 223. Do You Know Enough JavaScript To Learn React
 - **URL**: [https://www.youtube.com/watch?v=JR9wsVYp8RQ](https://www.youtube.com/watch?v=JR9wsVYp8RQ)
 - **Channel**: Web Dev Simplified
 - **Duration**: 6:28
@@ -9647,7 +9675,7 @@
   
   #React #WDS #JavaScript
 
-### 223. All The JavaScript You Need To Know For React
+### 224. All The JavaScript You Need To Know For React
 - **URL**: [https://www.youtube.com/watch?v=m55PTVUrlnA](https://www.youtube.com/watch?v=m55PTVUrlnA)
 - **Channel**: PedroTech
 - **Duration**: 28:00
@@ -9704,7 +9732,7 @@
   
   #reactjs #coding
 
-### 224. 100+ Web Development Things you Should Know
+### 225. 100+ Web Development Things you Should Know
 - **URL**: [https://www.youtube.com/watch?v=erEgovG9WBs](https://www.youtube.com/watch?v=erEgovG9WBs)
 - **Channel**: Fireship
 - **Duration**: 13:18
@@ -9744,7 +9772,7 @@
   - Web development roadmap for 2022
   - Intro to web development for beginners
 
-### 225. Python for Coding Interviews - Everything you need to Know
+### 226. Python for Coding Interviews - Everything you need to Know
 - **URL**: [https://www.youtube.com/watch?v=0K_eZGS5NsU](https://www.youtube.com/watch?v=0K_eZGS5NsU)
 - **Channel**: NeetCode
 - **Duration**: 26:18
@@ -9786,7 +9814,7 @@
   
   #coding #interview #python
 
-### 226. My 10 “Clean” Code Principles (Start These Now)
+### 227. My 10 “Clean” Code Principles (Start These Now)
 - **URL**: [https://www.youtube.com/watch?v=wSDyiEjhp8k](https://www.youtube.com/watch?v=wSDyiEjhp8k)
 - **Channel**: Conner Ardman
 - **Duration**: 15:12
@@ -9822,7 +9850,7 @@
   
   Business/brands 👉 youtube@connerardman.com
 
-### 227. Copilot Chat in Visual Studio Code | GitHub Universe
+### 228. Copilot Chat in Visual Studio Code | GitHub Universe
 - **URL**: [https://www.youtube.com/watch?v=a2DDYMEPwbE](https://www.youtube.com/watch?v=a2DDYMEPwbE)
 - **Channel**: GitHub
 - **Duration**: 9:48
@@ -9864,7 +9892,7 @@
   About GitHub
   It’s where over 100 million developers create, share, and ship the best code possible. It’s a place for anyone, from anywhere, to build anything—it’s where the world builds software. https://github.com
 
-### 228. This UI component library is mind-blowing
+### 229. This UI component library is mind-blowing
 - **URL**: [https://www.youtube.com/watch?v=RPa3_AD1_Vs](https://www.youtube.com/watch?v=RPa3_AD1_Vs)
 - **Channel**: Beyond Fireship
 - **Duration**: 8:23
@@ -9880,7 +9908,7 @@
   Parallax Tutorial https://youtu.be/UgIwjLg4ONk
   Fireship Next.js Course https://fireship.io/courses/nextjs/
 
-### 229. Build a Chrome Extension – Course for Beginners
+### 230. Build a Chrome Extension – Course for Beginners
 - **URL**: [https://www.youtube.com/watch?v=0n809nd4Zu4](https://www.youtube.com/watch?v=0n809nd4Zu4)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 1:06:25
@@ -9927,7 +9955,7 @@
   
   Read hundreds of articles on programming: https://freecodecamp.org/news
 
-### 230. 40 APIs Every Developer Should Use (in 12 minutes)
+### 231. 40 APIs Every Developer Should Use (in 12 minutes)
 - **URL**: [https://www.youtube.com/watch?v=YHxj3LvZoLQ](https://www.youtube.com/watch?v=YHxj3LvZoLQ)
 - **Channel**: Coding with Lewis
 - **Duration**: 12:23
@@ -10005,7 +10033,7 @@
   11:40 digidates
   12:05 OpenSky Network
 
-### 231. Never* use git pull
+### 232. Never* use git pull
 - **URL**: [https://www.youtube.com/watch?v=xN1-2p06Urc](https://www.youtube.com/watch?v=xN1-2p06Urc)
 - **Channel**: Philomatics
 - **Duration**: 4:02
@@ -10034,7 +10062,7 @@
   ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
   Everything here is for informational purposes only. All non-licensed clips used for fair use commentary, criticism, and educational purposes.  See Hosseinzadeh v. Klein, 276 F.Supp.3d 34 (S.D.N.Y. 2017); Equals Three, LLC v. Jukin Media, Inc., 139 F. Supp. 3d 1094 (C.D. Cal. 2015).
 
-### 232. 35 Things Every Programmer Should Know
+### 233. 35 Things Every Programmer Should Know
 - **URL**: [https://www.youtube.com/watch?v=ODp-yivAUnY](https://www.youtube.com/watch?v=ODp-yivAUnY)
 - **Channel**: Coding with Lewis
 - **Duration**: 18:01
@@ -10082,7 +10110,7 @@
   16:30 The Deployment Process
   17:43 AI!?!?!?!?!?
 
-### 233. Prompt Engineering Tutorial – Master ChatGPT and LLM Responses
+### 234. Prompt Engineering Tutorial – Master ChatGPT and LLM Responses
 - **URL**: [https://www.youtube.com/watch?v=_ZvnD73m40o](https://www.youtube.com/watch?v=_ZvnD73m40o)
 - **Channel**: freeCodeCamp.org
 - **Duration**: 41:36
@@ -10145,7 +10173,7 @@
   
   Read hundreds of articles on programming: https://freecodecamp.org/news
 
-### 234. The Easy Way to Design Top Tier Websites
+### 235. The Easy Way to Design Top Tier Websites
 - **URL**: [https://www.youtube.com/watch?v=qyomWr_C_jA](https://www.youtube.com/watch?v=qyomWr_C_jA)
 - **Channel**: Sajid
 - **Duration**: 11:54
@@ -10167,7 +10195,7 @@
   
   https://www.iamsajid.com/
 
-### 235. Nesting "If Statements" Is Bad. Do This Instead.
+### 236. Nesting "If Statements" Is Bad. Do This Instead.
 - **URL**: [https://www.youtube.com/watch?v=Zmx0Ou5TNJs](https://www.youtube.com/watch?v=Zmx0Ou5TNJs)
 - **Channel**: Flutter Mapp
 - **Duration**: 1:00
@@ -10209,7 +10237,7 @@
   #shorts 
   #Flutter
 
-### 236. 5 wild new AI tools you can try right now
+### 237. 5 wild new AI tools you can try right now
 - **URL**: [https://www.youtube.com/watch?v=BY81yNttfpg](https://www.youtube.com/watch?v=BY81yNttfpg)
 - **Channel**: Fireship
 - **Duration**: 4:15
@@ -10255,7 +10283,7 @@
   - How to use Stable Diffusion 3 medium
   - AI generated sound effects tools
 
-### 237. JavaScript Course for Beginners – Your First Step to Web Development
+### 238. JavaScript Course for Beginners – Your First Step to Web Development
 - **URL**: [https://www.youtube.com/watch?v=W6NZfCO5SIk](https://www.youtube.com/watch?v=W6NZfCO5SIk)
 - **Channel**: Programming with Mosh
 - **Duration**: 48:17
@@ -10309,7 +10337,7 @@
   
   #coding #javascript #webdevelopment
 
-### 238. These Coding Projects Will Set You Apart as a Programmer (w/ Instructions Included)
+### 239. These Coding Projects Will Set You Apart as a Programmer (w/ Instructions Included)
 - **URL**: [https://www.youtube.com/watch?v=8XVI_Zrvz3c](https://www.youtube.com/watch?v=8XVI_Zrvz3c)
 - **Channel**: ForrestKnight
 - **Duration**: 21:08
@@ -10376,7 +10404,7 @@
   My PC Build:  https://bit.ly/my-coding-gear
   My AI GPU: https://amzn.to/3uvmUmz
 
-### 239. Make LIBREOFFICE more compatible with MICROSOFT OFFICE & 365
+### 240. Make LIBREOFFICE more compatible with MICROSOFT OFFICE & 365
 - **URL**: [https://www.youtube.com/watch?v=G0che2Az9hw](https://www.youtube.com/watch?v=G0che2Az9hw)
 - **Channel**: The Linux Experiment
 - **Duration**: 15:23
@@ -10452,7 +10480,7 @@
   
   https://www.youtube.com/watch?v=s87xFvfeg7Y&t=3s
 
-### 240. Exciting Update: Sync Tasks with Google Events - Now Available!
+### 241. Exciting Update: Sync Tasks with Google Events - Now Available!
 - **URL**: [https://www.youtube.com/watch?v=Wr0ybMGlVz4](https://www.youtube.com/watch?v=Wr0ybMGlVz4)
 - **Channel**: TickTick
 - **Duration**: 2:47
@@ -10482,7 +10510,7 @@
   TICKTICK OFFICIAL WEBSITE：
   https://ticktick.com/
 
-### 241. Watermark and Flatten with Automator
+### 242. Watermark and Flatten with Automator
 - **URL**: [https://www.youtube.com/watch?v=qKBklVNO_NQ](https://www.youtube.com/watch?v=qKBklVNO_NQ)
 - **Channel**: ShelleyWeb
 - **Duration**: 6:05
@@ -10499,7 +10527,7 @@
   
   https://pitchclipsgraphics.com/wordpress-hosting-and-maintenance/
 
-### 242. This (Free) App Lets You Play Windows Steam Games on MacOS
+### 243. This (Free) App Lets You Play Windows Steam Games on MacOS
 - **URL**: [https://www.youtube.com/watch?v=kS1nDox1yRo](https://www.youtube.com/watch?v=kS1nDox1yRo)
 - **Channel**: Bog
 - **Duration**: 4:16
@@ -10533,7 +10561,7 @@
   
   Not playing Windows games on Mac, but Steam play unsupported games like Minecraft on Mac, But Paralells and Crossover, or any other windows game playing on Mac fast like that. This is a tutorial / Windows on Mac with Whiskey of run on Mac and FPS to launch games on Mac in 2025.
 
-### 243. Change These 13 Hidden Chrome Settings Now!
+### 244. Change These 13 Hidden Chrome Settings Now!
 - **URL**: [https://www.youtube.com/watch?v=V5cdFJqknE8](https://www.youtube.com/watch?v=V5cdFJqknE8)
 - **Channel**: ThioJoe
 - **Duration**: 14:32
@@ -10572,7 +10600,7 @@
   ⇨ http://Facebook.com/ThioJoeTV
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 244. Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!
+### 245. Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!
 - **URL**: [https://www.youtube.com/watch?v=jC4v5AS4RIM](https://www.youtube.com/watch?v=jC4v5AS4RIM)
 - **Channel**: Jeff Su
 - **Duration**: 8:30
@@ -10642,7 +10670,7 @@
   
   #chatgpt #googlebard #promptengineering
 
-### 245. Microsoft Copilot - Excel has forever changed
+### 246. Microsoft Copilot - Excel has forever changed
 - **URL**: [https://www.youtube.com/watch?v=F1ILGTXKUQM](https://www.youtube.com/watch?v=F1ILGTXKUQM)
 - **Channel**: Luke Barousse
 - **Duration**: 10:05
@@ -10688,7 +10716,7 @@
   
   #datanerd #dataanalyst #datascience
 
-### 246. Most people don't know how to use it (Seriously)
+### 247. Most people don't know how to use it (Seriously)
 - **URL**: [https://www.youtube.com/watch?v=Cm6dUQ6t57A](https://www.youtube.com/watch?v=Cm6dUQ6t57A)
 - **Channel**: Bog
 - **Duration**: 6:54
@@ -10711,7 +10739,7 @@
   🔒 - VPN I'm using rn - https://bit.ly/bogProtonVPN
   💻 - My MacBook - https://amzn.to/4e2Ajcw
 
-### 247. How To Write a COLD Email (Template)
+### 248. How To Write a COLD Email (Template)
 - **URL**: [https://www.youtube.com/watch?v=B6Q7BUmAh-I](https://www.youtube.com/watch?v=B6Q7BUmAh-I)
 - **Channel**: Bog
 - **Duration**: 3:29
@@ -10754,7 +10782,7 @@
   2:03 5 Tips For Writing Better Cold Emails
   3:04 Bonus Tip
 
-### 248. 25 Mac Settings You Have to Change
+### 249. 25 Mac Settings You Have to Change
 - **URL**: [https://www.youtube.com/watch?v=psPgSN1bPLY](https://www.youtube.com/watch?v=psPgSN1bPLY)
 - **Channel**: Snazzy Labs
 - **Duration**: 21:32
@@ -10803,7 +10831,7 @@
   18:40 - Stop Substantial Screenshots
   19:52 - Hide Ur Pecker
 
-### 249. How To Get Out of Tutorial Hell (Step by Step Guide)
+### 250. How To Get Out of Tutorial Hell (Step by Step Guide)
 - **URL**: [https://www.youtube.com/watch?v=343EWZS9O88](https://www.youtube.com/watch?v=343EWZS9O88)
 - **Channel**: bigboxSWE
 - **Duration**: 4:54
@@ -10850,7 +10878,7 @@
   [2] Nick Janetakis YouTube: https://www.youtube.com/c/NickJanetakis 
   [3] Music massobeats - honey jam https://www.youtube.com/watch?v=HGMQbVfYVmI
 
-### 250. ChatGPT Update: Custom Instructions in ChatGPT! (Full Guide)
+### 251. ChatGPT Update: Custom Instructions in ChatGPT! (Full Guide)
 - **URL**: [https://www.youtube.com/watch?v=TbbA44Jaric](https://www.youtube.com/watch?v=TbbA44Jaric)
 - **Channel**: AI Foundations
 - **Duration**: 13:19
@@ -10892,7 +10920,7 @@
   
   #chatgpt #custominstructions
 
-### 251. The Black Box Method: How to Learn Hard Concepts Quickly
+### 252. The Black Box Method: How to Learn Hard Concepts Quickly
 - **URL**: [https://www.youtube.com/watch?v=RDzsrmMl48I](https://www.youtube.com/watch?v=RDzsrmMl48I)
 - **Channel**: Colin Galen
 - **Duration**: 14:09
@@ -10922,7 +10950,7 @@
   Practicality/useful libraries 11:27
   Final remarks 13:07
 
-### 252. Use these instead of vh
+### 253. Use these instead of vh
 - **URL**: [https://www.youtube.com/watch?v=ru3U8MHbFFI](https://www.youtube.com/watch?v=ru3U8MHbFFI)
 - **Channel**: Kevin Powell
 - **Duration**: 6:06
@@ -10978,7 +11006,7 @@
   
   And whatever you do, don't forget to keep on making your corner of the internet just a little bit more awesome!
 
-### 253. I tried MacOS for 1 year. Here’s what I learned.
+### 254. I tried MacOS for 1 year. Here’s what I learned.
 - **URL**: [https://www.youtube.com/watch?v=t7VqRGeVO0Y](https://www.youtube.com/watch?v=t7VqRGeVO0Y)
 - **Channel**: Bog
 - **Duration**: 6:20
@@ -11005,7 +11033,7 @@
   🔒 - VPN I'm using rn - https://bit.ly/bogProtonVPN
   💻 - My MacBook - https://amzn.to/4e2Ajcw
 
-### 254. 5 saal me 25 lakh kaise kamaye? | Tanay Pratap #hindi
+### 255. 5 saal me 25 lakh kaise kamaye? | Tanay Pratap #hindi
 - **URL**: [https://www.youtube.com/watch?v=IqNWxmvrlOQ](https://www.youtube.com/watch?v=IqNWxmvrlOQ)
 - **Channel**: Tanay Pratap
 - **Duration**: 17:11
@@ -11046,7 +11074,7 @@
   What am I building? Today, 25 million Indians prepare for government job entrance exams. They do it for years together. The probability of success is less than 1% but they still do it. Why? For the lack of a structured alternative to launch their white-collar career. I am building Invact to bridge this gap. 
   How? Follow me to know, it's a long story. I am telling it in parts every day.
 
-### 255. The COMPLETE CS2 Settings Guide 2024 (Resolution, Video, Audio Crosshair, FPS, and More)
+### 256. The COMPLETE CS2 Settings Guide 2024 (Resolution, Video, Audio Crosshair, FPS, and More)
 - **URL**: [https://www.youtube.com/watch?v=yhoEElKV4as](https://www.youtube.com/watch?v=yhoEElKV4as)
 - **Channel**: voocsgo
 - **Duration**: 13:49
@@ -11086,7 +11114,7 @@
   
   tags: CS2, CS2 settings, Settings, CS2 FPS Optimization, FPS Boost, CS2 video settings, CS2 audio settings, CS2 game settings, autoexec, auto exec, keybinds, launch options, -high
 
-### 256. You Need To Use This Windows Feature
+### 257. You Need To Use This Windows Feature
 - **URL**: [https://www.youtube.com/watch?v=Wj3U6QS7rOo](https://www.youtube.com/watch?v=Wj3U6QS7rOo)
 - **Channel**: TechWiser
 - **Duration**: 1:00
@@ -11120,7 +11148,7 @@
   
   #Tech #Smartphones #TeamTechWiser
 
-### 257. You Are Using YouTube Wrong!
+### 258. You Are Using YouTube Wrong!
 - **URL**: [https://www.youtube.com/watch?v=9KOnqipqrWU](https://www.youtube.com/watch?v=9KOnqipqrWU)
 - **Channel**: TechWiser
 - **Duration**: 0:54
@@ -11154,7 +11182,7 @@
   
   #Tech #Smartphones #TeamTechWiser
 
-### 258. Absolute BEGINNER Guide to the Mac OS Terminal
+### 259. Absolute BEGINNER Guide to the Mac OS Terminal
 - **URL**: [https://www.youtube.com/watch?v=aKRYQsKR46I](https://www.youtube.com/watch?v=aKRYQsKR46I)
 - **Channel**: Percy Grunwald from TopTechSkills
 - **Duration**: 17:03
@@ -11199,7 +11227,7 @@
   
   I'm Percy Grunwald from https://TopTechSkills.com here to help you get to the next level in programming, web development, DevOps and more! I hope you found this video useful, please leave a comment if there's anything I can help you with.
 
-### 259. Have Your Mac Terminal Suggest Commands - Brew ZSH-AutoSuggestions
+### 260. Have Your Mac Terminal Suggest Commands - Brew ZSH-AutoSuggestions
 - **URL**: [https://www.youtube.com/watch?v=UdUb8WPR4f0](https://www.youtube.com/watch?v=UdUb8WPR4f0)
 - **Channel**: EasyOSX
 - **Duration**: 5:47
@@ -11232,7 +11260,7 @@
   
   #homebrew #mac #terminal #commandline #autosuggestion #zsh  #bash
 
-### 260. Setup Autocomplete in your Mac Terminal - zsh-autocomplete
+### 261. Setup Autocomplete in your Mac Terminal - zsh-autocomplete
 - **URL**: [https://www.youtube.com/watch?v=ZhFFs5ltNDs](https://www.youtube.com/watch?v=ZhFFs5ltNDs)
 - **Channel**: EasyOSX
 - **Duration**: 4:24
@@ -11258,7 +11286,7 @@
   --If you click a link and purchase something through our articles, these may be affiliate links through which we earn a commission.  Commission on products do not affect editorial ability or direction, and we try to add affiliate links to items we either do or would recommend and use ourselves.  We do not take money or affiliate commissions from companies in exchange for reviewing their products. 
   #mac #apple #homebrew #brew #terminal #autocomplete #zsh
 
-### 261. How to Customize Zsh Command Prompt Text
+### 262. How to Customize Zsh Command Prompt Text
 - **URL**: [https://www.youtube.com/watch?v=p4h-5B8k2NY](https://www.youtube.com/watch?v=p4h-5B8k2NY)
 - **Channel**: Coding With Adam
 - **Duration**: 13:00
@@ -11307,7 +11335,7 @@
   00:09:48 Right prompt text
   00:12:02 Hide last login
 
-### 262. macOS Homebrew Explained in 1 Minute: Formula, Keg, Cellar, Cask, Bottle, and Tap
+### 263. macOS Homebrew Explained in 1 Minute: Formula, Keg, Cellar, Cask, Bottle, and Tap
 - **URL**: [https://www.youtube.com/watch?v=GWERB5GNExY](https://www.youtube.com/watch?v=GWERB5GNExY)
 - **Channel**: James Murdza
 - **Duration**: 0:47
@@ -11331,7 +11359,7 @@
   
   For related guides and tutorials: https://jamesmurdza.com/
 
-### 263. How to Install Python on Mac (Homebrew)
+### 264. How to Install Python on Mac (Homebrew)
 - **URL**: [https://www.youtube.com/watch?v=6sJ0qKTyJnc](https://www.youtube.com/watch?v=6sJ0qKTyJnc)
 - **Channel**: Dave Ebbelaar
 - **Duration**: 4:13
@@ -11355,7 +11383,7 @@
   - https://instagram.com/daveebbelaar
   - https://twitter.com/daveebbelaar
 
-### 264. Using Cursor - the AI powered VS Code alt for the first time…
+### 265. Using Cursor - the AI powered VS Code alt for the first time…
 - **URL**: [https://www.youtube.com/watch?v=n4DRPGWTmpc](https://www.youtube.com/watch?v=n4DRPGWTmpc)
 - **Channel**: Huw Prosser
 - **Duration**: 7:20
@@ -11366,7 +11394,7 @@
 - **Description**:
   Check out https://carter.chat
 
-### 265. Figma did WHAT!???? - Config 2023 Announcements
+### 266. Figma did WHAT!???? - Config 2023 Announcements
 - **URL**: [https://www.youtube.com/watch?v=HV_74hKcNws](https://www.youtube.com/watch?v=HV_74hKcNws)
 - **Channel**: Juxtopposed
 - **Duration**: 4:09
@@ -11389,7 +11417,7 @@
   
   #config23 #figma #devmode #figmatutorial
 
-### 266. Rise of the Dark Mode
+### 267. Rise of the Dark Mode
 - **URL**: [https://www.youtube.com/watch?v=6U9iC-c15AI](https://www.youtube.com/watch?v=6U9iC-c15AI)
 - **Channel**: Juxtopposed
 - **Duration**: 4:39
@@ -11422,7 +11450,7 @@
   
   #darkmode #webdesign #uidesign
 
-### 267. Special Windows Folders You Need to Know About
+### 268. Special Windows Folders You Need to Know About
 - **URL**: [https://www.youtube.com/watch?v=Sxt8WrtlUno](https://www.youtube.com/watch?v=Sxt8WrtlUno)
 - **Channel**: ThioJoe
 - **Duration**: 8:39
@@ -11457,7 +11485,7 @@
   
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 268. How to learn to code FAST using ChatGPT (it's a game changer seriously)
+### 269. How to learn to code FAST using ChatGPT (it's a game changer seriously)
 - **URL**: [https://www.youtube.com/watch?v=pkKQBhQyUyQ](https://www.youtube.com/watch?v=pkKQBhQyUyQ)
 - **Channel**: Nick White
 - **Duration**: 10:39
@@ -11498,7 +11526,7 @@
   
   #programming #SoftwareEngineering #Coding
 
-### 269. Unravelling the Magic behind Polyrhythms
+### 270. Unravelling the Magic behind Polyrhythms
 - **URL**: [https://www.youtube.com/watch?v=Kt3DavtVGVE](https://www.youtube.com/watch?v=Kt3DavtVGVE)
 - **Channel**: Hyperplexed
 - **Duration**: 17:49
@@ -11521,7 +11549,7 @@
   Hypnotized SpongeBob And Patrick 3D Desktop Wallpaper By jes123 on wallpaper.com
   Link: https://bit.ly/3IPuJw2
 
-### 270. How to write a Strong Resume for Software Developer #2 | For Freshers & Experienced
+### 271. How to write a Strong Resume for Software Developer #2 | For Freshers & Experienced
 - **URL**: [https://www.youtube.com/watch?v=2UPCEA6187s](https://www.youtube.com/watch?v=2UPCEA6187s)
 - **Channel**: Akshay Saini
 - **Duration**: 18:14
@@ -11569,7 +11597,7 @@
   
   #TipsAndTricks #InterviewTips #AkshaySaini
 
-### 271. Top 7 Podcasts To Make You RICH
+### 272. Top 7 Podcasts To Make You RICH
 - **URL**: [https://www.youtube.com/watch?v=Cnb8AXsKkTM](https://www.youtube.com/watch?v=Cnb8AXsKkTM)
 - **Channel**: Vedant Rusty
 - **Duration**: 8:13
@@ -11606,7 +11634,7 @@
   If you're the Twitter type,
   https://twitter.com/vedantrusty
 
-### 272. ~/.dotfiles in 100 Seconds
+### 273. ~/.dotfiles in 100 Seconds
 - **URL**: [https://www.youtube.com/watch?v=r_MpUP6aKiQ](https://www.youtube.com/watch?v=r_MpUP6aKiQ)
 - **Channel**: Fireship
 - **Duration**: 13:54
@@ -11637,7 +11665,7 @@
   - vscode-icons
   - Fira Code Font
 
-### 273. Branchless Programming: Why "If" is Sloowww... and what we can do about it!
+### 274. Branchless Programming: Why "If" is Sloowww... and what we can do about it!
 - **URL**: [https://www.youtube.com/watch?v=bVJ-mWWL7cE](https://www.youtube.com/watch?v=bVJ-mWWL7cE)
 - **Channel**: Creel
 - **Duration**: 19:25
@@ -11662,7 +11690,7 @@
   OpenOffice: https://www.openoffice.org/
   Gimp: https://www.gimp.org/
 
-### 274. Naming Things in Code
+### 275. Naming Things in Code
 - **URL**: [https://www.youtube.com/watch?v=-J3wNP6u5YU](https://www.youtube.com/watch?v=-J3wNP6u5YU)
 - **Channel**: CodeAesthetic
 - **Duration**: 7:25
@@ -11685,7 +11713,7 @@
    
   #softwaredesign  #code #programming
 
-### 275. DON'T WRITE CODE YOURSELF | HOW I USE IT?
+### 276. DON'T WRITE CODE YOURSELF | HOW I USE IT?
 - **URL**: [https://www.youtube.com/watch?v=rVuemq-RxWs](https://www.youtube.com/watch?v=rVuemq-RxWs)
 - **Channel**: Striver
 - **Duration**: 11:59
@@ -11705,7 +11733,7 @@
   Check out our Website f: https://www.takeuforward.org/
   Linkedin/Instagram/Telegram: https://linktr.ee/takeUforward
 
-### 276. Google Accounts Just Got an AWESOME New Feature - Passkeys
+### 277. Google Accounts Just Got an AWESOME New Feature - Passkeys
 - **URL**: [https://www.youtube.com/watch?v=VuzddtQZeT8](https://www.youtube.com/watch?v=VuzddtQZeT8)
 - **Channel**: ThioJoe
 - **Duration**: 11:06
@@ -11739,7 +11767,7 @@
   My Gear & Equipment ⇨ https://kit.co/ThioJoe
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 277. Why You Shouldn't Nest Your Code
+### 278. Why You Shouldn't Nest Your Code
 - **URL**: [https://www.youtube.com/watch?v=CFRhGnuXG-4](https://www.youtube.com/watch?v=CFRhGnuXG-4)
 - **Channel**: CodeAesthetic
 - **Duration**: 8:30
@@ -11754,7 +11782,7 @@
   
   Correction: At 2:20 the inversion should be "less than or equal", not "less than"
 
-### 278. GitHub Readme Images Tutorial (screenshots in readmes)
+### 279. GitHub Readme Images Tutorial (screenshots in readmes)
 - **URL**: [https://www.youtube.com/watch?v=hHbWF1Bvgf4](https://www.youtube.com/watch?v=hHbWF1Bvgf4)
 - **Channel**: TanUv90
 - **Duration**: 3:51
@@ -11775,7 +11803,7 @@
   ❮img src="images/you-picture.png" width="100" ❯
   -Only specify 1 attribute to maintain the aspect ratio
 
-### 279. Windows FINALLY Got a Package Manager - Here's Why It's Awesome
+### 280. Windows FINALLY Got a Package Manager - Here's Why It's Awesome
 - **URL**: [https://www.youtube.com/watch?v=uxr7m8wDeGA](https://www.youtube.com/watch?v=uxr7m8wDeGA)
 - **Channel**: ThioJoe
 - **Duration**: 17:41
@@ -11810,7 +11838,7 @@
   My Gear & Equipment ⇨ https://kit.co/ThioJoe
   ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 
-### 280. ChatGPT Crash Course | 10 Practical Use Cases For Developers
+### 281. ChatGPT Crash Course | 10 Practical Use Cases For Developers
 - **URL**: [https://www.youtube.com/watch?v=o_joulYVndM](https://www.youtube.com/watch?v=o_joulYVndM)
 - **Channel**: Traversy Media
 - **Duration**: 32:34
@@ -11853,7 +11881,7 @@
   23:45 - #9 Natural Language Programming
   29:08 - #10 - UIs & Layouts
 
-### 281. 25 VS Code Productivity Tips and Speed Hacks
+### 282. 25 VS Code Productivity Tips and Speed Hacks
 - **URL**: [https://www.youtube.com/watch?v=ifTF3ags0XI](https://www.youtube.com/watch?v=ifTF3ags0XI)
 - **Channel**: Fireship
 - **Duration**: 11:35
@@ -11920,7 +11948,7 @@
   - vscode-icons
   - Fira Code Font
 
-### 282. Top 10 Best VS Code Extensions
+### 283. Top 10 Best VS Code Extensions
 - **URL**: [https://www.youtube.com/watch?v=c5GAS_PMXDs](https://www.youtube.com/watch?v=c5GAS_PMXDs)
 - **Channel**: codeSTACKr
 - **Duration**: 17:37
@@ -11986,7 +12014,7 @@
   
   #codeSTACKr #vscode #learntocode
 
-### 283. AutoGPT: This Is ChatGPT Supercharged!
+### 284. AutoGPT: This Is ChatGPT Supercharged!
 - **URL**: [https://www.youtube.com/watch?v=LqjVMy2qhRY](https://www.youtube.com/watch?v=LqjVMy2qhRY)
 - **Channel**: Two Minute Papers
 - **Duration**: 7:19
@@ -12026,7 +12054,7 @@
   Twitter: https://twitter.com/twominutepapers
   Web: https://cg.tuwien.ac.at/~zsolnai/
 
-### 284. 10 Math Concepts for Programmers
+### 285. 10 Math Concepts for Programmers
 - **URL**: [https://www.youtube.com/watch?v=bOCHTHkBoAs](https://www.youtube.com/watch?v=bOCHTHkBoAs)
 - **Channel**: Fireship
 - **Duration**: 9:32
@@ -12073,7 +12101,7 @@
   - Combinatorics explained
   - How does Big-O notation work
 
-### 285. BEST WAY to read and understand code
+### 286. BEST WAY to read and understand code
 - **URL**: [https://www.youtube.com/watch?v=XTZVbmz7LpY](https://www.youtube.com/watch?v=XTZVbmz7LpY)
 - **Channel**: The Cherno
 - **Duration**: 17:24
@@ -12106,7 +12134,7 @@
   
   This video is sponsored by Brilliant.
 
-### 286. Most Powerful Apps to Customize at the System-Level in 2023!
+### 287. Most Powerful Apps to Customize at the System-Level in 2023!
 - **URL**: [https://www.youtube.com/watch?v=zoYY3JdPQ3Q](https://www.youtube.com/watch?v=zoYY3JdPQ3Q)
 - **Channel**: HowToMen
 - **Duration**: 13:03
@@ -12220,7 +12248,7 @@
   10:20 SystemUI Tuner
   11:15 How to Enable Shizuku
 
-### 287. 20+ Windows features you didn’t know about
+### 288. 20+ Windows features you didn’t know about
 - **URL**: [https://www.youtube.com/watch?v=4GASGO0go5I](https://www.youtube.com/watch?v=4GASGO0go5I)
 - **Channel**: Linus Tech Tips
 - **Duration**: 16:17
@@ -12280,7 +12308,7 @@
   11:43 Windows has SSH built in now
   12:29 Keyboard shortcuts, God Mode, and other tricks
 
-### 288. How principled coders outperform the competition
+### 289. How principled coders outperform the competition
 - **URL**: [https://www.youtube.com/watch?v=q1qKv5TBaOA](https://www.youtube.com/watch?v=q1qKv5TBaOA)
 - **Channel**: Coderized
 - **Duration**: 11:11
@@ -12361,7 +12389,7 @@
   
   Special thanks go to Vita and Jakob, for helping me with all my thoughts and suggesting improvements!
 
-### 289. 3 Tips To Write Clean Code (from an ex-Google software engineer)
+### 290. 3 Tips To Write Clean Code (from an ex-Google software engineer)
 - **URL**: [https://www.youtube.com/watch?v=HcijbAI4eB0](https://www.youtube.com/watch?v=HcijbAI4eB0)
 - **Channel**: Clément Mihailescu
 - **Duration**: 17:12
@@ -12380,7 +12408,7 @@
   
   Prepping for coding interviews or systems design interviews? Practice with hundreds of video explanations of popular interview questions and a full-fledged coding workspace on AlgoExpert - https://www.algoexpert.io - and use the promo code "clem" for a discount on the platform!
 
-### 290. How I Got Good at Coding Interviews
+### 291. How I Got Good at Coding Interviews
 - **URL**: [https://www.youtube.com/watch?v=SVvr3ZjtjI8](https://www.youtube.com/watch?v=SVvr3ZjtjI8)
 - **Channel**: NeetCode
 - **Duration**: 6:29
@@ -12411,7 +12439,7 @@
   
   Disclosure: Some of the links above may be affiliate links, from which I may earn a small commission.
 
-### 291. MY ULTIMATE LEETCODE TRICKS
+### 292. MY ULTIMATE LEETCODE TRICKS
 - **URL**: [https://www.youtube.com/watch?v=p_9t8uhXQdk](https://www.youtube.com/watch?v=p_9t8uhXQdk)
 - **Channel**: PIRATE KING
 - **Duration**: 8:12
@@ -12523,7 +12551,7 @@
   #leetcode #coding #tricks 
   #codinginterview #tipsandtricks #pirateking
 
-### 292. How to NOT Fail a Technical Interview
+### 293. How to NOT Fail a Technical Interview
 - **URL**: [https://www.youtube.com/watch?v=1t1_a1BZ04o](https://www.youtube.com/watch?v=1t1_a1BZ04o)
 - **Channel**: Fireship
 - **Duration**: 8:26
@@ -12564,7 +12592,7 @@
   - Failing a technical interview
   - How to prepare for programming interview
 
-### 293. How to "Google It" like a Senior Software Engineer
+### 294. How to "Google It" like a Senior Software Engineer
 - **URL**: [https://www.youtube.com/watch?v=cEBkvm0-rg0](https://www.youtube.com/watch?v=cEBkvm0-rg0)
 - **Channel**: Fireship
 - **Duration**: 4:07
